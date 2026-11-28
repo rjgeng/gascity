@@ -1,6 +1,6 @@
 {
   "author": "rjgeng",
-  "generated_at": "2026-11-28T15:48:32Z",
+  "generated_at": "2026-11-28T16:51:41Z",
   "prs": {
     "9560": {
       "title": "fix(dolt): mol-dog-backup exits non-zero when a database fails to sync",
@@ -252,7 +252,7 @@
         "quad341"
       ],
       "human_comment_authors": [],
-      "updated_at": "2026-11-27T19:31:31Z"
+      "updated_at": "2026-11-28T16:05:30Z"
     },
     "8227": {
       "title": "fix(mail/beadmail): read-mail retention sweep no longer closes a message marked unread after the snapshot",

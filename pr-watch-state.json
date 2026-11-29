@@ -1,6 +1,6 @@
 {
   "author": "rjgeng",
-  "generated_at": "2026-11-29T03:46:23Z",
+  "generated_at": "2026-11-29T04:51:35Z",
   "prs": {
     "9560": {
       "title": "fix(dolt): mol-dog-backup exits non-zero when a database fails to sync",

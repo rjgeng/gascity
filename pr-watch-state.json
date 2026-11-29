@@ -1,6 +1,6 @@
 {
   "author": "rjgeng",
-  "generated_at": "2026-11-29T06:50:39Z",
+  "generated_at": "2026-11-29T07:46:50Z",
   "prs": {
     "5365": {
       "title": "fix(supervisor): auto-unregister on repeated stale-config load failures (#5313)",
@@ -10,7 +10,10 @@
       "mergeable_state": "blocked",
       "html_url": "https://github.com/gastownhall/gascity/pull/5365",
       "human_review_authors": [],
-      "human_comment_authors": ["kyoto-bonsai", "quad341"],
+      "human_comment_authors": [
+        "kyoto-bonsai",
+        "quad341"
+      ],
       "updated_at": "2026-11-23T03:23:20Z"
     },
     "5854": {
@@ -21,7 +24,9 @@
       "mergeable_state": "clean",
       "html_url": "https://github.com/gastownhall/gascity/pull/5854",
       "human_review_authors": [],
-      "human_comment_authors": ["quad341"],
+      "human_comment_authors": [
+        "quad341"
+      ],
       "updated_at": "2026-11-17T04:45:03Z"
     },
     "6007": {
@@ -32,7 +37,9 @@
       "mergeable_state": "blocked",
       "html_url": "https://github.com/gastownhall/gascity/pull/6007",
       "human_review_authors": [],
-      "human_comment_authors": ["A3Ackerman"],
+      "human_comment_authors": [
+        "A3Ackerman"
+      ],
       "updated_at": "2026-11-22T13:02:53Z"
     },
     "6325": {
@@ -75,8 +82,13 @@
       "merged_at": null,
       "mergeable_state": "blocked",
       "html_url": "https://github.com/gastownhall/gascity/pull/6410",
-      "human_review_authors": ["quad341"],
-      "human_comment_authors": ["brandonmartin", "quad341"],
+      "human_review_authors": [
+        "quad341"
+      ],
+      "human_comment_authors": [
+        "brandonmartin",
+        "quad341"
+      ],
       "updated_at": "2026-11-27T16:36:45Z"
     },
     "7524": {
@@ -130,7 +142,9 @@
       "merged_at": null,
       "mergeable_state": "unstable",
       "html_url": "https://github.com/gastownhall/gascity/pull/8227",
-      "human_review_authors": ["quad341"],
+      "human_review_authors": [
+        "quad341"
+      ],
       "human_comment_authors": [],
       "updated_at": "2026-11-22T12:44:30Z"
     },
@@ -141,7 +155,9 @@
       "merged_at": null,
       "mergeable_state": "blocked",
       "html_url": "https://github.com/gastownhall/gascity/pull/8605",
-      "human_review_authors": ["quad341"],
+      "human_review_authors": [
+        "quad341"
+      ],
       "human_comment_authors": [],
       "updated_at": "2026-11-28T16:05:30Z"
     },
@@ -164,7 +180,9 @@
       "mergeable_state": "clean",
       "html_url": "https://github.com/gastownhall/gascity/pull/8878",
       "human_review_authors": [],
-      "human_comment_authors": ["kyoto-bonsai"],
+      "human_comment_authors": [
+        "kyoto-bonsai"
+      ],
       "updated_at": "2026-11-10T02:49:37Z"
     },
     "8982": {
@@ -175,7 +193,9 @@
       "mergeable_state": "clean",
       "html_url": "https://github.com/gastownhall/gascity/pull/8982",
       "human_review_authors": [],
-      "human_comment_authors": ["kyoto-bonsai"],
+      "human_comment_authors": [
+        "kyoto-bonsai"
+      ],
       "updated_at": "2026-11-09T11:23:22Z"
     },
     "9135": {
@@ -219,7 +239,9 @@
       "mergeable_state": "clean",
       "html_url": "https://github.com/gastownhall/gascity/pull/9201",
       "human_review_authors": [],
-      "human_comment_authors": ["julianknutsen"],
+      "human_comment_authors": [
+        "julianknutsen"
+      ],
       "updated_at": "2026-11-19T14:02:46Z"
     },
     "9202": {
@@ -340,7 +362,9 @@
       "mergeable_state": "clean",
       "html_url": "https://github.com/gastownhall/gascity/pull/9517",
       "human_review_authors": [],
-      "human_comment_authors": ["julianknutsen"],
+      "human_comment_authors": [
+        "julianknutsen"
+      ],
       "updated_at": "2026-11-27T13:40:26Z"
     },
     "9546": {

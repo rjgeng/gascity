@@ -1,6 +1,6 @@
 {
   "author": "rjgeng",
-  "generated_at": "2026-11-29T15:50:04Z",
+  "generated_at": "2026-11-29T16:48:28Z",
   "prs": {
     "5365": {
       "title": "fix(supervisor): auto-unregister on repeated stale-config load failures (#5313)",
@@ -96,11 +96,11 @@
       "state": "open",
       "merged": false,
       "merged_at": null,
-      "mergeable_state": "blocked",
+      "mergeable_state": "clean",
       "html_url": "https://github.com/gastownhall/gascity/pull/7524",
       "human_review_authors": [],
       "human_comment_authors": [],
-      "updated_at": "2026-11-29T15:19:47Z"
+      "updated_at": "2026-11-29T16:34:19Z"
     },
     "8052": {
       "title": "docs(wait): document the every-leg-fatal invariant in prepareWaitWakeStateHooked (#7998)",

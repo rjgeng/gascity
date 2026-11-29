@@ -1,1 +1,404 @@
-ewogICJhdXRob3IiOiAicmpnZW5nIiwKICAiZ2VuZXJhdGVkX2F0IjogIjIwMjYtMTEtMjlUMDU6NTA6NDBaIiwKICAicHJzIjogewogICAgIjk1NjAiOiB7CiAgICAgICJ0aXRsZSI6ICJmaXgoZG9sdCk6IG1vbC1kb2ctYmFja3VwIGV4aXRzIG5vbi16ZXJvIHdoZW4gYSBkYXRhYmFzZSBmYWlscyB0byBzeW5jIiwKICAgICAgInN0YXRlIjogIm9wZW4iLAogICAgICAibWVyZ2VkIjogZmFsc2UsCiAgICAgICJtZXJnZWRfYXQiOiBudWxsLAogICAgICAibWVyZ2VhYmxlX3N0YXRlIjogImJsb2NrZWQiLAogICAgICAiaHRtbF91cmwiOiAiaHR0cHM6Ly9naXRodWIuY29tL2dhc3Rvd25oYWxsL2dhc2NpdHkvcHVsbC85NTYwIiwKICAgICAgImh1bWFuX3Jldmlld19hdXRob3JzIjogW10sCiAgICAgICJodW1hbl9jb21tZW50X2F1dGhvcnMiOiBbXSwKICAgICAgInVwZGF0ZWRfYXQiOiAiMjAyNi0xMS0yOFQwNDoxNDo0NloiCiAgICB9LAogICAgIjk1NTUiOiB7CiAgICAgICJ0aXRsZSI6ICJ0ZXN0KGNtZC9nYyk6IGdpdmUgdGhlIGRlZmF1bHQtYnJhbmNoIHByb2JlIHRlc3RzIGEgZGVhZGxpbmUgYSBjb2xkIGdpdCBzdGFydCBjYW4gbWVldCIsCiAgICAgICJzdGF0ZSI6ICJvcGVuIiwKICAgICAgIm1lcmdlZCI6IGZhbHNlLAogICAgICAibWVyZ2VkX2F0IjogbnVsbCwKICAgICAgIm1lcmdlYWJsZV9zdGF0ZSI6ICJjbGVhbiIsCiAgICAgICJodG1sX3VybCI6ICJodHRwczovL2dpdGh1Yi5jb20vZ2FzdG93bmhhbGwvZ2FzY2l0eS9wdWxsLzk1NTUiLAogICAgICAiaHVtYW5fcmV2aWV3X2F1dGhvcnMiOiBbXSwKICAgICAgImh1bWFuX2NvbW1lbnRfYXV0aG9ycyI6IFtdLAogICAgICAidXBkYXRlZF9hdCI6ICIyMDI2LTExLTI4VDAzOjI1OjE2WiIKICAgIH0sCiAgICAiOTU0NiI6IHsKICAgICAgInRpdGxlIjogImZpeChzdXBlcnZpc29yKTogcmVmdXNlIHNoZWxsLW9ubHkgcHJvdmlkZXIgcm91dGluZyBuYW1lcyBvbiBpbnN0YWxsIiwKICAgICAgInN0YXRlIjogIm9wZW4iLAogICAgICAibWVyZ2VkIjogZmFsc2UsCiAgICAgICJtZXJnZWRfYXQiOiBudWxsLAogICAgICAibWVyZ2VhYmxlX3N0YXRlIjogImNsZWFuIiwKICAgICAgImh0bWxfdXJsIjogImh0dHBzOi8vZ2l0aHViLmNvbS9nYXN0b3duaGFsbC9nYXNjaXR5L3B1bGwvOTU0NiIsCiAgICAgICJodW1hbl9yZXZpZXdfYXV0aG9ycyI6IFtdLAogICAgICAiaHVtYW5fY29tbWVudF9hdXRob3JzIjogW10sCiAgICAgICJ1cGRhdGVkX2F0IjogIjIwMjYtMTEtMjdUMTk6MTE6MTBaIgogICAgfSwKICAgICI5NTE3IjogewogICAgICAidGl0bGUiOiAiZml4KGRpc3BhdGNoKTogc2V0dGxlIGEgc2NvcGUgYm9keSBhcyBmYWlsIHdoZW4gYSBtZW1iZXIgY2xvc2VzIGFmdGVyIGEgc2libGluZyBmYWlsZWQgKCM5NTA3KSIsCiAgICAgICJzdGF0ZSI6ICJvcGVuIiwKICAgICAgIm1lcmdlZCI6IGZhbHNlLAogICAgICAibWVyZ2VkX2F0IjogbnVsbCwKICAgICAgIm1lcmdlYWJsZV9zdGF0ZSI6ICJjbGVhbiIsCiAgICAgICJodG1sX3VybCI6ICJodHRwczovL2dpdGh1Yi5jb20vZ2FzdG93bmhhbGwvZ2FzY2l0eS9wdWxsLzk1MTciLAogICAgICAiaHVtYW5fcmV2aWV3X2F1dGhvcnMiOiBbXSwKICAgICAgImh1bWFuX2NvbW1lbnRfYXV0aG9ycyI6IFsKICAgICAgICAianVsaWFua251dHNlbiIKICAgICAgXSwKICAgICAgInVwZGF0ZWRfYXQiOiAiMjAyNi0xMS0yN1QxMzo0MDoyNloiCiAgICB9LAogICAgIjk1MTYiOiB7CiAgICAgICJ0aXRsZSI6ICJmaXgoY29uZmlnKTogbGV0IGEgc2Vzc2lvbiBzZWUgYSB3aXNwIGl0IGFscmVhZHkgY2xhaW1lZCAoIzk0NDIpIiwKICAgICAgInN0YXRlIjogIm9wZW4iLAogICAgICAibWVyZ2VkIjogZmFsc2UsCiAgICAgICJtZXJnZWRfYXQiOiBudWxsLAogICAgICAibWVyZ2VhYmxlX3N0YXRlIjogImNsZWFuIiwKICAgICAgImh0bWxfdXJsIjogImh0dHBzOi8vZ2l0aHViLmNvbS9nYXN0b3duaGFsbC9nYXNjaXR5L3B1bGwvOTUxNiIsCiAgICAgICJodW1hbl9yZXZpZXdfYXV0aG9ycyI6IFtdLAogICAgICAiaHVtYW5fY29tbWVudF9hdXRob3JzIjogW10sCiAgICAgICJ1cGRhdGVkX2F0IjogIjIwMjYtMTEtMjdUMDE6MzA6NDFaIgogICAgfSwKICAgICI5NDgyIjogewogICAgICAidGl0bGUiOiAiY21kL2djOiB1c2UgdGhlIGVuZHBvaW50LWtleWVkIERvbHQgcGFzc3dvcmQgZm9yIHRoZSBkaXJlY3QgcHJvYmUgKDk0MDIpIiwKICAgICAgInN0YXRlIjogIm9wZW4iLAogICAgICAibWVyZ2VkIjogZmFsc2UsCiAgICAgICJtZXJnZWRfYXQiOiBudWxsLAogICAgICAibWVyZ2VhYmxlX3N0YXRlIjogInVuc3RhYmxlIiwKICAgICAgImh0bWxfdXJsIjogImh0dHBzOi8vZ2l0aHViLmNvbS9nYXN0b3duaGFsbC9nYXNjaXR5L3B1bGwvOTQ4MiIsCiAgICAgICJodW1hbl9yZXZpZXdfYXV0aG9ycyI6IFtdLAogICAgICAiaHVtYW5fY29tbWVudF9hdXRob3JzIjogW10sCiAgICAgICJ1cGRhdGVkX2F0IjogIjIwMjYtMTEtMjRUMjE6MjU6NTNaIgogICAgfSwKICAgICI5MzQ3IjogewogICAgICAidGl0bGUiOiAiZml4KGRvY3Rvcik6IGtpbGwgYSBwYWNrIHNjcmlwdCdzIHByb2Nlc3MgZ3JvdXAgd2hlbiBpdHMgY2hlY2sgdGltZXMgb3V0ICgjODUwNCkiLAogICAgICAic3RhdGUiOiAib3BlbiIsCiAgICAgICJtZXJnZWQiOiBmYWxzZSwKICAgICAgIm1lcmdlZF9hdCI6IG51bGwsCiAgICAgICJtZXJnZWFibGVfc3RhdGUiOiAiY2xlYW4iLAogICAgICAiaHRtbF91cmwiOiAiaHR0cHM6Ly9naXRodWIuY29tL2dhc3Rvd25oYWxsL2dhc2NpdHkvcHVsbC85MzQ3IiwKICAgICAgImh1bWFuX3Jldmlld19hdXRob3JzIjogW10sCiAgICAgICJodW1hbl9jb21tZW50X2F1dGhvcnMiOiBbXSwKICAgICAgInVwZGF0ZWRfYXQiOiAiMjAyNi0xMS0yMlQxMjo0ODoxNVoiCiAgICB9LAogICAgIjkzNDAiOiB7CiAgICAgICJ0aXRsZSI6ICJmaXgoZXZlbnRzKTogcmVjb3JkIHRoZSBDTEkgYWN0b3IgYXMgY2xhaW1lZF9hY3Rvcjsgc3RvcmVkIGFjdG9yIGlzIHVua25vd24gKCM5MTgwIG9wdGlvbiAzKSIsCiAgICAgICJzdGF0ZSI6ICJvcGVuIiwKICAgICAgIm1lcmdlZCI6IGZhbHNlLAogICAgICAibWVyZ2VkX2F0IjogbnVsbCwKICAgICAgIm1lcmdlYWJsZV9zdGF0ZSI6ICJjbGVhbiIsCiAgICAgICJodG1sX3VybCI6ICJodHRwczovL2dpdGh1Yi5jb20vZ2FzdG93bmhhbGwvZ2FzY2l0eS9wdWxsLzkzNDAiLAogICAgICAiaHVtYW5fcmV2aWV3X2F1dGhvcnMiOiBbXSwKICAgICAgImh1bWFuX2NvbW1lbnRfYXV0aG9ycyI6IFtdLAogICAgICAidXBkYXRlZF9hdCI6ICIyMDI2LTExLTIwVDIwOjI4OjI3WiIKICAgIH0sCiAgICAiOTMxOSI6IHsKICAgICAgInRpdGxlIjogImZpeChkYXNoYm9hcmQpOiBXb3JrZXJzIGFjdGl2ZSBjb3VudHMgZXZlcnkgcnVubmluZyBub24tb3JjaGVzdHJhdGlvbiBzZXNzaW9uICgjOTIzMCkiLAogICAgICAic3RhdGUiOiAib3BlbiIsCiAgICAgICJtZXJnZWQiOiBmYWxzZSwKICAgICAgIm1lcmdlZF9hdCI6IG51bGwsCiAgICAgICJtZXJnZWFibGVfc3RhdGUiOiAiY2xlYW4iLAogICAgICAiaHRtbF91cmwiOiAiaHR0cHM6Ly9naXRodWIuY29tL2dhc3Rvd25oYWxsL2dhc2NpdHkvcHVsbC85MzE5IiwKICAgICAgImh1bWFuX3Jldmlld19hdXRob3JzIjogW10sCiAgICAgICJodW1hbl9jb21tZW50X2F1dGhvcnMiOiBbXSwKICAgICAgInVwZGF0ZWRfYXQiOiAiMjAyNi0xMS0yMFQwNDoyNjowNloiCiAgICB9LAogICAgIjkzMTgiOiB7CiAgICAgICJ0aXRsZSI6ICJmaXgoZXZlbnRzKTogdmVyaWZpZWQgcHJpbmNpcGFsIHNldHMgdGhlIHN1cGVydmlzb3IgQVBJIGV2ZW50IGFjdG9yICgjOTE4MCBvcHRpb24gQSkiLAogICAgICAic3RhdGUiOiAib3BlbiIsCiAgICAgICJtZXJnZWQiOiBmYWxzZSwKICAgICAgIm1lcmdlZF9hdCI6IG51bGwsCiAgICAgICJtZXJnZWFibGVfc3RhdGUiOiAiY2xlYW4iLAogICAgICAiaHRtbF91cmwiOiAiaHR0cHM6Ly9naXRodWIuY29tL2dhc3Rvd25oYWxsL2dhc2NpdHkvcHVsbC85MzE4IiwKICAgICAgImh1bWFuX3Jldmlld19hdXRob3JzIjogW10sCiAgICAgICJodW1hbl9jb21tZW50X2F1dGhvcnMiOiBbXSwKICAgICAgInVwZGF0ZWRfYXQiOiAiMjAyNi0xMS0yMFQwNDoyNjowOVoiCiAgICB9LAogICAgIjkyNDQiOiB7CiAgICAgICJ0aXRsZSI6ICJmaXgoZGFzaGJvYXJkKTogV29ya2VycyBhY3RpdmUgY291bnRzIGV2ZXJ5IHJ1bm5pbmcgbm9uLW9yY2hlc3RyYXRpb24gc2Vzc2lvbiAoIzkyMzApIiwKICAgICAgInN0YXRlIjogIm9wZW4iLAogICAgICAibWVyZ2VkIjogZmFsc2UsCiAgICAgICJtZXJnZWRfYXQiOiBudWxsLAogICAgICAibWVyZ2VhYmxlX3N0YXRlIjogImNsZWFuIiwKICAgICAgImh0bWxfdXJsIjogImh0dHBzOi8vZ2l0aHViLmNvbS9nYXN0b3duaGFsbC9nYXNjaXR5L3B1bGwvOTI0NCIsCiAgICAgICJodW1hbl9yZXZpZXdfYXV0aG9ycyI6IFtdLAogICAgICAiaHVtYW5fY29tbWVudF9hdXRob3JzIjogW10sCiAgICAgICJ1cGRhdGVkX2F0IjogIjIwMjYtMTEtMThUMTE6MDE6MzJaIgogICAgfSwKICAgICI5MjIwIjogewogICAgICAidGl0bGUiOiAiZmVhdChkYXNoYm9hcmQpOiBzdXJmYWNlIG9wZW4gaHVtYW4gZ2F0ZXMgaW4gXCJOZWVkcyB5b3VcIiB2aWEgYSBkZWRpY2F0ZWQgcXVldWUiLAogICAgICAic3RhdGUiOiAib3BlbiIsCiAgICAgICJtZXJnZWQiOiBmYWxzZSwKICAgICAgIm1lcmdlZF9hdCI6IG51bGwsCiAgICAgICJtZXJnZWFibGVfc3RhdGUiOiAiY2xlYW4iLAogICAgICAiaHRtbF91cmwiOiAiaHR0cHM6Ly9naXRodWIuY29tL2dhc3Rvd25oYWxsL2dhc2NpdHkvcHVsbC85MjIwIiwKICAgICAgImh1bWFuX3Jldmlld19hdXRob3JzIjogW10sCiAgICAgICJodW1hbl9jb21tZW50X2F1dGhvcnMiOiBbXSwKICAgICAgInVwZGF0ZWRfYXQiOiAiMjAyNi0xMS0xOFQxMTowOTo0NFoiCiAgICB9LAogICAgIjkyMDUiOiB7CiAgICAgICJ0aXRsZSI6ICJmaXgoYmQgZW52KTogc3RyaXAgaW5oZXJpdGVkIEJFQURTX0RPTFRfU0VSVkVSX0RBVEFCQVNFIGFuZCBfTU9ERSBmcm9tIGNoaWxkIGVudnMiLAogICAgICAic3RhdGUiOiAib3BlbiIsCiAgICAgICJtZXJnZWQiOiBmYWxzZSwKICAgICAgIm1lcmdlZF9hdCI6IG51bGwsCiAgICAgICJtZXJnZWFibGVfc3RhdGUiOiAiY2xlYW4iLAogICAgICAiaHRtbF91cmwiOiAiaHR0cHM6Ly9naXRodWIuY29tL2dhc3Rvd25oYWxsL2dhc2NpdHkvcHVsbC85MjA1IiwKICAgICAgImh1bWFuX3Jldmlld19hdXRob3JzIjogW10sCiAgICAgICJodW1hbl9jb21tZW50X2F1dGhvcnMiOiBbXSwKICAgICAgInVwZGF0ZWRfYXQiOiAiMjAyNi0xMS0xOFQxMjoxMzoxMFoiCiAgICB9LAogICAgIjkyMDIiOiB7CiAgICAgICJ0aXRsZSI6ICJmaXgoZGlzcGF0Y2gpOiB0YWtlIG92ZXIgYW4gZXhjbHVzaXZlIHJlc2VydmF0aW9uIGhlbGQgYnkgYSBjbG9zZWQgZHJhaW4iLAogICAgICAic3RhdGUiOiAib3BlbiIsCiAgICAgICJtZXJnZWQiOiBmYWxzZSwKICAgICAgIm1lcmdlZF9hdCI6IG51bGwsCiAgICAgICJtZXJnZWFibGVfc3RhdGUiOiAiY2xlYW4iLAogICAgICAiaHRtbF91cmwiOiAiaHR0cHM6Ly9naXRodWIuY29tL2dhc3Rvd25oYWxsL2dhc2NpdHkvcHVsbC85MjAyIiwKICAgICAgImh1bWFuX3Jldmlld19hdXRob3JzIjogW10sCiAgICAgICJodW1hbl9jb21tZW50X2F1dGhvcnMiOiBbXSwKICAgICAgInVwZGF0ZWRfYXQiOiAiMjAyNi0xMS0xOFQxNDozODoxOVoiCiAgICB9LAogICAgIjkyMDEiOiB7CiAgICAgICJ0aXRsZSI6ICJmaXgoaG9vayk6IGdpdmUgZWFjaCBjbGFpbSBzdGVwIGl0cyBvd24gYnVkZ2V0IHNvIHRoZSBzdG9wIGdhdGUgY2Fubm90IHN0YXJ2ZSB0aGUgQ0FTIiwKICAgICAgInN0YXRlIjogIm9wZW4iLAogICAgICAibWVyZ2VkIjogZmFsc2UsCiAgICAgICJtZXJnZWRfYXQiOiBudWxsLAogICAgICAibWVyZ2VhYmxlX3N0YXRlIjogImNsZWFuIiwKICAgICAgImh0bWxfdXJsIjogImh0dHBzOi8vZ2l0aHViLmNvbS9nYXN0b3duaGFsbC9nYXNjaXR5L3B1bGwvOTIwMSIsCiAgICAgICJodW1hbl9yZXZpZXdfYXV0aG9ycyI6IFtdLAogICAgICAiaHVtYW5fY29tbWVudF9hdXRob3JzIjogWwogICAgICAgICJqdWxpYW5rbnV0c2VuIgogICAgICBdLAogICAgICAidXBkYXRlZF9hdCI6ICIyMDI2LTExLTE5VDE0OjAyOjQ2WiIKICAgIH0sCiAgICAiOTE2MCI6IHsKICAgICAgInRpdGxlIjogImZpeChhcGkpOiBsaXN0IGEgYm91bmRlZCBwb29sJ3Mgb3duIG5hbWVkIHNlc3Npb24gYmVzaWRlIGl0cyBzbG90cyIsCiAgICAgICJzdGF0ZSI6ICJvcGVuIiwKICAgICAgIm1lcmdlZCI6IGZhbHNlLAogICAgICAibWVyZ2VkX2F0IjogbnVsbCwKICAgICAgIm1lcmdlYWJsZV9zdGF0ZSI6ICJjbGVhbiIsCiAgICAgICJodG1sX3VybCI6ICJodHRwczovL2dpdGh1Yi5jb20vZ2FzdG93bmhhbGwvZ2FzY2l0eS9wdWxsLzkxNjAiLAogICAgICAiaHVtYW5fcmV2aWV3X2F1dGhvcnMiOiBbXSwKICAgICAgImh1bWFuX2NvbW1lbnRfYXV0aG9ycyI6IFtdLAogICAgICAidXBkYXRlZF9hdCI6ICIyMDI2LTExLTIwVDIxOjQ1OjM0WiIKICAgIH0sCiAgICAiOTE1MiI6IHsKICAgICAgInRpdGxlIjogImZpeChhcGkpOiByZXBvcnQgYW4gaW52YWxpZCBleHRtc2cgdHJhbnNjcmlwdCBjb252ZXJzYXRpb24gYXMgNDAwLCBub3QgNTAwIiwKICAgICAgInN0YXRlIjogIm9wZW4iLAogICAgICAibWVyZ2VkIjogZmFsc2UsCiAgICAgICJtZXJnZWRfYXQiOiBudWxsLAogICAgICAibWVyZ2VhYmxlX3N0YXRlIjogImNsZWFuIiwKICAgICAgImh0bWxfdXJsIjogImh0dHBzOi8vZ2l0aHViLmNvbS9nYXN0b3duaGFsbC9nYXNjaXR5L3B1bGwvOTE1MiIsCiAgICAgICJodW1hbl9yZXZpZXdfYXV0aG9ycyI6IFtdLAogICAgICAiaHVtYW5fY29tbWVudF9hdXRob3JzIjogW10sCiAgICAgICJ1cGRhdGVkX2F0IjogIjIwMjYtMTEtMThUMjE6NDA6MDNaIgogICAgfSwKICAgICI5MTM1IjogewogICAgICAidGl0bGUiOiAiZml4KG9wZW5jb2RlKTogcmVwbGFjZSBwcmVzZXQgbW9kZWwgaWRzIE9wZW5Db2RlIFplbiBubyBsb25nZXIgc2VydmVzIiwKICAgICAgInN0YXRlIjogIm9wZW4iLAogICAgICAibWVyZ2VkIjogZmFsc2UsCiAgICAgICJtZXJnZWRfYXQiOiBudWxsLAogICAgICAibWVyZ2VhYmxlX3N0YXRlIjogImNsZWFuIiwKICAgICAgImh0bWxfdXJsIjogImh0dHBzOi8vZ2l0aHViLmNvbS9nYXN0b3duaGFsbC9nYXNjaXR5L3B1bGwvOTEzNSIsCiAgICAgICJodW1hbl9yZXZpZXdfYXV0aG9ycyI6IFtdLAogICAgICAiaHVtYW5fY29tbWVudF9hdXRob3JzIjogW10sCiAgICAgICJ1cGRhdGVkX2F0IjogIjIwMjYtMTEtMThUMjE6NDA6MDBaIgogICAgfSwKICAgICI4OTgyIjogewogICAgICAidGl0bGUiOiAiZml4KGFwaSk6IHJlcG9ydCBubyBwcm92aWRlciBmb3IgYW55IHN0YXJ0X2NvbW1hbmQgYWdlbnQsIG5vdCBqdXN0IHRoZSBjb250cm9sIGRpc3BhdGNoZXIiLAogICAgICAic3RhdGUiOiAib3BlbiIsCiAgICAgICJtZXJnZWQiOiBmYWxzZSwKICAgICAgIm1lcmdlZF9hdCI6IG51bGwsCiAgICAgICJtZXJnZWFibGVfc3RhdGUiOiAiY2xlYW4iLAogICAgICAiaHRtbF91cmwiOiAiaHR0cHM6Ly9naXRodWIuY29tL2dhc3Rvd25oYWxsL2dhc2NpdHkvcHVsbC84OTgyIiwKICAgICAgImh1bWFuX3Jldmlld19hdXRob3JzIjogW10sCiAgICAgICJodW1hbl9jb21tZW50X2F1dGhvcnMiOiBbCiAgICAgICAgImt5b3RvLWJvbnNhaSIKICAgICAgXSwKICAgICAgInVwZGF0ZWRfYXQiOiAiMjAyNi0xMS0wOVQxMToyMzoyMloiCiAgICB9LAogICAgIjg4NzgiOiB7CiAgICAgICJ0aXRsZSI6ICJmaXgoZ2MgYmQpOiBsZXQgaGVhcnRiZWF0IGFjY2VwdCBiZCdzIG93biBmbGFncywgaGVscCwgYW5kIHRoZSBoYiBhbGlhcyIsCiAgICAgICJzdGF0ZSI6ICJvcGVuIiwKICAgICAgIm1lcmdlZCI6IGZhbHNlLAogICAgICAibWVyZ2VkX2F0IjogbnVsbCwKICAgICAgIm1lcmdlYWJsZV9zdGF0ZSI6ICJjbGVhbiIsCiAgICAgICJodG1sX3VybCI6ICJodHRwczovL2dpdGh1Yi5jb20vZ2FzdG93bmhhbGwvZ2FzY2l0eS9wdWxsLzg4NzgiLAogICAgICAiaHVtYW5fcmV2aWV3X2F1dGhvcnMiOiBbXSwKICAgICAgImh1bWFuX2NvbW1lbnRfYXV0aG9ycyI6IFsKICAgICAgICAia3lvdG8tYm9uc2FpIgogICAgICBdLAogICAgICAidXBkYXRlZF9hdCI6ICIyMDI2LTExLTEwVDAyOjQ5OjM3WiIKICAgIH0sCiAgICAiODc4OSI6IHsKICAgICAgInRpdGxlIjogImZpeChnYyk6IG5hbWVkV29ya1JlYWR5IG11c3Qgc2tpcCBibG9ja2VkIGluX3Byb2dyZXNzIHdvcmsgYmVhZHMiLAogICAgICAic3RhdGUiOiAib3BlbiIsCiAgICAgICJtZXJnZWQiOiBmYWxzZSwKICAgICAgIm1lcmdlZF9hdCI6IG51bGwsCiAgICAgICJtZXJnZWFibGVfc3RhdGUiOiAiY2xlYW4iLAogICAgICAiaHRtbF91cmwiOiAiaHR0cHM6Ly9naXRodWIuY29tL2dhc3Rvd25oYWxsL2dhc2NpdHkvcHVsbC84Nzg5IiwKICAgICAgImh1bWFuX3Jldmlld19hdXRob3JzIjogW10sCiAgICAgICJodW1hbl9jb21tZW50X2F1dGhvcnMiOiBbXSwKICAgICAgInVwZGF0ZWRfYXQiOiAiMjAyNi0xMS0wM1QxODo0NzoyNloiCiAgICB9LAogICAgIjg2MDUiOiB7CiAgICAgICJ0aXRsZSI6ICJmaXgoZ2MpOiBib3VuZCBldmVudC1vcmRlciBjdXJzb3IgdG8gbG9nIGhlYWQsIG5vdCAwLCBvbiBsb2cgcmVzZXQiLAogICAgICAic3RhdGUiOiAib3BlbiIsCiAgICAgICJtZXJnZWQiOiBmYWxzZSwKICAgICAgIm1lcmdlZF9hdCI6IG51bGwsCiAgICAgICJtZXJnZWFibGVfc3RhdGUiOiAiYmxvY2tlZCIsCiAgICAgICJodG1sX3VybCI6ICJodHRwczovL2dpdGh1Yi5jb20vZ2FzdG93bmhhbGwvZ2FzY2l0eS9wdWxsLzg2MDUiLAogICAgICAiaHVtYW5fcmV2aWV3X2F1dGhvcnMiOiBbCiAgICAgICAgInF1YWQzNDEiCiAgICAgIF0sCiAgICAgICJodW1hbl9jb21tZW50X2F1dGhvcnMiOiBbXSwKICAgICAgInVwZGF0ZWRfYXQiOiAiMjAyNi0xMS0yOFQxNjowNTozMFoiCiAgICB9LAogICAgIjgyMjciOiB7CiAgICAgICJ0aXRsZSI6ICJmaXgobWFpbC9iZWFkbWFpbCk6IHJlYWQtbWFpbCByZXRlbnRpb24gc3dlZXAgbm8gbG9uZ2VyIGNsb3NlcyBhIG1lc3NhZ2UgbWFya2VkIHVucmVhZCBhZnRlciB0aGUgc25hcHNob3QiLAogICAgICAic3RhdGUiOiAib3BlbiIsCiAgICAgICJtZXJnZWQiOiBmYWxzZSwKICAgICAgIm1lcmdlZF9hdCI6IG51bGwsCiAgICAgICJtZXJnZWFibGVfc3RhdGUiOiAidW5zdGFibGUiLAogICAgICAiaHRtbF91cmwiOiAiaHR0cHM6Ly9naXRodWIuY29tL2dhc3Rvd25oYWxsL2dhc2NpdHkvcHVsbC84MjI3IiwKICAgICAgImh1bWFuX3Jldmlld19hdXRob3JzIjogWwogICAgICAgICJxdWFkMzQxIgogICAgICBdLAogICAgICAiaHVtYW5fY29tbWVudF9hdXRob3JzIjogW10sCiAgICAgICJ1cGRhdGVkX2F0IjogIjIwMjYtMTEtMjJUMTI6NDQ6MzBaIgogICAgfSwKICAgICI4MDcwIjogewogICAgICAidGl0bGUiOiAiZml4KHRyYWNlKTogcmVwb3J0IHRoZSBzcGVjaWZpYyBjYXAsIG5vdCBub19kZW1hbmQsIHdoZW4gYSBwb29sIHdpdGggcmVhbCBkZW1hbmQgaXMgcmVmdXNlZCIsCiAgICAgICJzdGF0ZSI6ICJvcGVuIiwKICAgICAgIm1lcmdlZCI6IGZhbHNlLAogICAgICAibWVyZ2VkX2F0IjogbnVsbCwKICAgICAgIm1lcmdlYWJsZV9zdGF0ZSI6ICJibG9ja2VkIiwKICAgICAgImh0bWxfdXJsIjogImh0dHBzOi8vZ2l0aHViLmNvbS9nYXN0b3duaGFsbC9nYXNjaXR5L3B1bGwvODA3MCIsCiAgICAgICJodW1hbl9yZXZpZXdfYXV0aG9ycyI6IFtdLAogICAgICAiaHVtYW5fY29tbWVudF9hdXRob3JzIjogW10sCiAgICAgICJ1cGRhdGVkX2F0IjogIjIwMjYtMTEtMjJUMTM6MDA6NTNaIgogICAgfSwKICAgICI4MDYxIjogewogICAgICAidGl0bGUiOiAiZml4OiBzdXBlcnZpc29yIGxhdW5jaGQgdGhyb3R0bGluZyAoIzgwMTUpIGFuZCByZWFwZXIncyBmYWxzZSBlc2NhbGF0aW9uIG9uIGJkIDEuMy4xIHNpbmdsZS1kZWxldGUgKCM4MDA3KSIsCiAgICAgICJzdGF0ZSI6ICJvcGVuIiwKICAgICAgIm1lcmdlZCI6IGZhbHNlLAogICAgICAibWVyZ2VkX2F0IjogbnVsbCwKICAgICAgIm1lcmdlYWJsZV9zdGF0ZSI6ICJjbGVhbiIsCiAgICAgICJodG1sX3VybCI6ICJodHRwczovL2dpdGh1Yi5jb20vZ2FzdG93bmhhbGwvZ2FzY2l0eS9wdWxsLzgwNjEiLAogICAgICAiaHVtYW5fcmV2aWV3X2F1dGhvcnMiOiBbXSwKICAgICAgImh1bWFuX2NvbW1lbnRfYXV0aG9ycyI6IFtdLAogICAgICAidXBkYXRlZF9hdCI6ICIyMDI2LTExLTE3VDA0OjQwOjM4WiIKICAgIH0sCiAgICAiODA1MiI6IHsKICAgICAgInRpdGxlIjogImRvY3Mod2FpdCk6IGRvY3VtZW50IHRoZSBldmVyeS1sZWctZmF0YWwgaW52YXJpYW50IGluIHByZXBhcmVXYWl0V2FrZVN0YXRlSG9va2VkICgjNzk5OCkiLAogICAgICAic3RhdGUiOiAib3BlbiIsCiAgICAgICJtZXJnZWQiOiBmYWxzZSwKICAgICAgIm1lcmdlZF9hdCI6IG51bGwsCiAgICAgICJtZXJnZWFibGVfc3RhdGUiOiAiYmxvY2tlZCIsCiAgICAgICJodG1sX3VybCI6ICJodHRwczovL2dpdGh1Yi5jb20vZ2FzdG93bmhhbGwvZ2FzY2l0eS9wdWxsLzgwNTIiLAogICAgICAiaHVtYW5fcmV2aWV3X2F1dGhvcnMiOiBbXSwKICAgICAgImh1bWFuX2NvbW1lbnRfYXV0aG9ycyI6IFtdLAogICAgICAidXBkYXRlZF9hdCI6ICIyMDI2LTExLTIyVDEzOjAxOjA3WiIKICAgIH0sCiAgICAiNzUyNCI6IHsKICAgICAgInRpdGxlIjogImZpeChwb29sKTogcHJlc2VydmUgY2Fub25pY2FsIGh1bWFuIGhhbmRvZmZzIiwKICAgICAgInN0YXRlIjogIm9wZW4iLAogICAgICAibWVyZ2VkIjogZmFsc2UsCiAgICAgICJtZXJnZWRfYXQiOiBudWxsLAogICAgICAibWVyZ2VhYmxlX3N0YXRlIjogImJsb2NrZWQiLAogICAgICAiaHRtbF91cmwiOiAiaHR0cHM6Ly9naXRodWIuY29tL2dhc3Rvd25oYWxsL2dhc2NpdHkvcHVsbC83NTI0IiwKICAgICAgImh1bWFuX3Jldmlld19hdXRob3JzIjogW10sCiAgICAgICJodW1hbl9jb21tZW50X2F1dGhvcnMiOiBbXSwKICAgICAgInVwZGF0ZWRfYXQiOiAiMjAyNi0xMS0yMlQxMzowMToyMFoiCiAgICB9LAogICAgIjY0MTAiOiB7CiAgICAgICJ0aXRsZSI6ICJmaXgocG9vbCk6IHRyZWF0IGEgbGl2ZSBzZXNzaW9uJ3MgY3VycmVudGx5X3Byb2Nlc3NpbmdfYmVhZF9pZCBhcyBmaXJzdC1wYXJ0eSBwcm9vZiBvZiBvd25lcnNoaXAiLAogICAgICAic3RhdGUiOiAib3BlbiIsCiAgICAgICJtZXJnZWQiOiBmYWxzZSwKICAgICAgIm1lcmdlZF9hdCI6IG51bGwsCiAgICAgICJtZXJnZWFibGVfc3RhdGUiOiAiYmxvY2tlZCIsCiAgICAgICJodG1sX3VybCI6ICJodHRwczovL2dpdGh1Yi5jb20vZ2FzdG93bmhhbGwvZ2FzY2l0eS9wdWxsLzY0MTAiLAogICAgICAiaHVtYW5fcmV2aWV3X2F1dGhvcnMiOiBbCiAgICAgICAgInF1YWQzNDEiCiAgICAgIF0sCiAgICAgICJodW1hbl9jb21tZW50X2F1dGhvcnMiOiBbCiAgICAgICAgImJyYW5kb25tYXJ0aW4iLAogICAgICAgICJxdWFkMzQxIgogICAgICBdLAogICAgICAidXBkYXRlZF9hdCI6ICIyMDI2LTExLTI3VDE2OjM2OjQ1WiIKICAgIH0sCiAgICAiNjMzNyI6IHsKICAgICAgInRpdGxlIjogImZpeChob29rKTogY2xvc2UgMyBmYWlsLW9wZW4gZ2FwcyBpbiBob29rQ2xhaW1EaXJMb29rc0xpa2VSZXBvIHJlcG8tbWFya2VyIGRldGVjdGlvbiIsCiAgICAgICJzdGF0ZSI6ICJvcGVuIiwKICAgICAgIm1lcmdlZCI6IGZhbHNlLAogICAgICAibWVyZ2VkX2F0IjogbnVsbCwKICAgICAgIm1lcmdlYWJsZV9zdGF0ZSI6ICJjbGVhbiIsCiAgICAgICJodG1sX3VybCI6ICJodHRwczovL2dpdGh1Yi5jb20vZ2FzdG93bmhhbGwvZ2FzY2l0eS9wdWxsLzYzMzciLAogICAgICAiaHVtYW5fcmV2aWV3X2F1dGhvcnMiOiBbXSwKICAgICAgImh1bWFuX2NvbW1lbnRfYXV0aG9ycyI6IFtdLAogICAgICAidXBkYXRlZF9hdCI6ICIyMDI2LTExLTIyVDEzOjAyOjI2WiIKICAgIH0sCiAgICAiNjMyNiI6IHsKICAgICAgInRpdGxlIjogImZpeCh0bXV4KTogY29ycm9ib3JhdGUgTGlzdFJ1bm5pbmcncyBTZXJ2ZXJBYnNlbnQgd2l0aCBhIHNvY2tldCBvYnNlcnZhdGlvbiIsCiAgICAgICJzdGF0ZSI6ICJvcGVuIiwKICAgICAgIm1lcmdlZCI6IGZhbHNlLAogICAgICAibWVyZ2VkX2F0IjogbnVsbCwKICAgICAgIm1lcmdlYWJsZV9zdGF0ZSI6ICJjbGVhbiIsCiAgICAgICJodG1sX3VybCI6ICJodHRwczovL2dpdGh1Yi5jb20vZ2FzdG93bmhhbGwvZ2FzY2l0eS9wdWxsLzYzMjYiLAogICAgICAiaHVtYW5fcmV2aWV3X2F1dGhvcnMiOiBbXSwKICAgICAgImh1bWFuX2NvbW1lbnRfYXV0aG9ycyI6IFtdLAogICAgICAidXBkYXRlZF9hdCI6ICIyMDI2LTExLTIyVDEzOjAxOjU5WiIKICAgIH0sCiAgICAiNjMyNSI6IHsKICAgICAgInRpdGxlIjogImZpeCh3b3JrdHJlZSk6IHN0b3AgVGVzdE1hbmFnZWREcnlSdW5Eb2VzTm90UHVibGlzaFByb3ZlbmFuY2UgZmxha2luZyBvbiB0cmFuc2llbnQgZ2l0IGxvY2sgZmlsZXMiLAogICAgICAic3RhdGUiOiAib3BlbiIsCiAgICAgICJtZXJnZWQiOiBmYWxzZSwKICAgICAgIm1lcmdlZF9hdCI6IG51bGwsCiAgICAgICJtZXJnZWFibGVfc3RhdGUiOiAiY2xlYW4iLAogICAgICAiaHRtbF91cmwiOiAiaHR0cHM6Ly9naXRodWIuY29tL2dhc3Rvd25oYWxsL2dhc2NpdHkvcHVsbC82MzI1IiwKICAgICAgImh1bWFuX3Jldmlld19hdXRob3JzIjogW10sCiAgICAgICJodW1hbl9jb21tZW50X2F1dGhvcnMiOiBbXSwKICAgICAgInVwZGF0ZWRfYXQiOiAiMjAyNi0xMS0yMlQxMzowMTo0NloiCiAgICB9LAogICAgIjYwMDciOiB7CiAgICAgICJ0aXRsZSI6ICJmaXgoYmVhZHMpOiBjb25zdWx0IG5hdGl2ZS1vcGVuIGRlZmVycmFsIGJlZm9yZSBkaWFsaW5nIHRoZSBpZGVudGl0eSBwcm9iZSAoIzU5NjUpIiwKICAgICAgInN0YXRlIjogIm9wZW4iLAogICAgICAibWVyZ2VkIjogZmFsc2UsCiAgICAgICJtZXJnZWRfYXQiOiBudWxsLAogICAgICAibWVyZ2VhYmxlX3N0YXRlIjogImJsb2NrZWQiLAogICAgICAiaHRtbF91cmwiOiAiaHR0cHM6Ly9naXRodWIuY29tL2dhc3Rvd25oYWxsL2dhc2NpdHkvcHVsbC82MDA3IiwKICAgICAgImh1bWFuX3Jldmlld19hdXRob3JzIjogW10sCiAgICAgICJodW1hbl9jb21tZW50X2F1dGhvcnMiOiBbCiAgICAgICAgIkEzQWNrZXJtYW4iCiAgICAgIF0sCiAgICAgICJ1cGRhdGVkX2F0IjogIjIwMjYtMTEtMjJUMTM6MDI6NTNaIgogICAgfSwKICAgICI1ODU0IjogewogICAgICAidGl0bGUiOiAiY2hvcmUoYXBpKTogcmVnZW5lcmF0ZSBnZW5lcmF0ZWQgYXJ0aWZhY3RzIGZvciBhIG5ldyBHRVQgL3Nlc3Npb25zID9lbnJpY2g9IHF1ZXJ5IHBhcmFtIiwKICAgICAgInN0YXRlIjogIm9wZW4iLAogICAgICAibWVyZ2VkIjogZmFsc2UsCiAgICAgICJtZXJnZWRfYXQiOiBudWxsLAogICAgICAibWVyZ2VhYmxlX3N0YXRlIjogImNsZWFuIiwKICAgICAgImh0bWxfdXJsIjogImh0dHBzOi8vZ2l0aHViLmNvbS9nYXN0b3duaGFsbC9nYXNjaXR5L3B1bGwvNTg1NCIsCiAgICAgICJodW1hbl9yZXZpZXdfYXV0aG9ycyI6IFtdLAogICAgICAiaHVtYW5fY29tbWVudF9hdXRob3JzIjogWwogICAgICAgICJxdWFkMzQxIgogICAgICBdLAogICAgICAidXBkYXRlZF9hdCI6ICIyMDI2LTExLTE3VDA0OjQ1OjAzWiIKICAgIH0sCiAgICAiNTM2NSI6IHsKICAgICAgInRpdGxlIjogImZpeChzdXBlcnZpc29yKTogYXV0by11bnJlZ2lzdGVyIG9uIHJlcGVhdGVkIHN0YWxlLWNvbmZpZyBsb2FkIGZhaWx1cmVzICgjNTMxMykiLAogICAgICAic3RhdGUiOiAib3BlbiIsCiAgICAgICJtZXJnZWQiOiBmYWxzZSwKICAgICAgIm1lcmdlZF9hdCI6IG51bGwsCiAgICAgICJtZXJnZWFibGVfc3RhdGUiOiAiYmxvY2tlZCIsCiAgICAgICJodG1sX3VybCI6ICJodHRwczovL2dpdGh1Yi5jb20vZ2FzdG93bmhhbGwvZ2FzY2l0eS9wdWxsLzUzNjUiLAogICAgICAiaHVtYW5fcmV2aWV3X2F1dGhvcnMiOiBbXSwKICAgICAgImh1bWFuX2NvbW1lbnRfYXV0aG9ycyI6IFsKICAgICAgICAia3lvdG8tYm9uc2FpIiwKICAgICAgICAicXVhZDM0MSIKICAgICAgXSwKICAgICAgInVwZGF0ZWRfYXQiOiAiMjAyNi0xMS0yM1QwMzoyMzoyMFoiCiAgICB9CiAgfQp9
+{
+  "author": "rjgeng",
+  "generated_at": "2026-11-29T05:50:40Z",
+  "prs": {
+    "9560": {
+      "title": "fix(dolt): mol-dog-backup exits non-zero when a database fails to sync",
+      "state": "open",
+      "merged": false,
+      "merged_at": null,
+      "mergeable_state": "blocked",
+      "html_url": "https://github.com/gastownhall/gascity/pull/9560",
+      "human_review_authors": [],
+      "human_comment_authors": [],
+      "updated_at": "2026-11-28T04:14:46Z"
+    },
+    "9555": {
+      "title": "test(cmd/gc): give the default-branch probe tests a deadline a cold git start can meet",
+      "state": "open",
+      "merged": false,
+      "merged_at": null,
+      "mergeable_state": "clean",
+      "html_url": "https://github.com/gastownhall/gascity/pull/9555",
+      "human_review_authors": [],
+      "human_comment_authors": [],
+      "updated_at": "2026-11-28T03:25:16Z"
+    },
+    "9546": {
+      "title": "fix(supervisor): refuse shell-only provider routing names on install",
+      "state": "open",
+      "merged": false,
+      "merged_at": null,
+      "mergeable_state": "clean",
+      "html_url": "https://github.com/gastownhall/gascity/pull/9546",
+      "human_review_authors": [],
+      "human_comment_authors": [],
+      "updated_at": "2026-11-27T19:11:10Z"
+    },
+    "9517": {
+      "title": "fix(dispatch): settle a scope body as fail when a member closes after a sibling failed (#9507)",
+      "state": "open",
+      "merged": false,
+      "merged_at": null,
+      "mergeable_state": "clean",
+      "html_url": "https://github.com/gastownhall/gascity/pull/9517",
+      "human_review_authors": [],
+      "human_comment_authors": [
+        "julianknutsen"
+      ],
+      "updated_at": "2026-11-27T13:40:26Z"
+    },
+    "9516": {
+      "title": "fix(config): let a session see a wisp it already claimed (#9442)",
+      "state": "open",
+      "merged": false,
+      "merged_at": null,
+      "mergeable_state": "clean",
+      "html_url": "https://github.com/gastownhall/gascity/pull/9516",
+      "human_review_authors": [],
+      "human_comment_authors": [],
+      "updated_at": "2026-11-27T01:30:41Z"
+    },
+    "9482": {
+      "title": "cmd/gc: use the endpoint-keyed Dolt password for the direct probe (9402)",
+      "state": "open",
+      "merged": false,
+      "merged_at": null,
+      "mergeable_state": "unstable",
+      "html_url": "https://github.com/gastownhall/gascity/pull/9482",
+      "human_review_authors": [],
+      "human_comment_authors": [],
+      "updated_at": "2026-11-24T21:25:53Z"
+    },
+    "9347": {
+      "title": "fix(doctor): kill a pack script's process group when its check times out (#8504)",
+      "state": "open",
+      "merged": false,
+      "merged_at": null,
+      "mergeable_state": "clean",
+      "html_url": "https://github.com/gastownhall/gascity/pull/9347",
+      "human_review_authors": [],
+      "human_comment_authors": [],
+      "updated_at": "2026-11-22T12:48:15Z"
+    },
+    "9340": {
+      "title": "fix(events): record the CLI actor as claimed_actor; stored actor is unknown (#9180 option 3)",
+      "state": "open",
+      "merged": false,
+      "merged_at": null,
+      "mergeable_state": "clean",
+      "html_url": "https://github.com/gastownhall/gascity/pull/9340",
+      "human_review_authors": [],
+      "human_comment_authors": [],
+      "updated_at": "2026-11-20T20:28:27Z"
+    },
+    "9319": {
+      "title": "fix(dashboard): Workers active counts every running non-orchestration session (#9230)",
+      "state": "open",
+      "merged": false,
+      "merged_at": null,
+      "mergeable_state": "clean",
+      "html_url": "https://github.com/gastownhall/gascity/pull/9319",
+      "human_review_authors": [],
+      "human_comment_authors": [],
+      "updated_at": "2026-11-20T04:26:06Z"
+    },
+    "9318": {
+      "title": "fix(events): verified principal sets the supervisor API event actor (#9180 option A)",
+      "state": "open",
+      "merged": false,
+      "merged_at": null,
+      "mergeable_state": "clean",
+      "html_url": "https://github.com/gastownhall/gascity/pull/9318",
+      "human_review_authors": [],
+      "human_comment_authors": [],
+      "updated_at": "2026-11-20T04:26:09Z"
+    },
+    "9244": {
+      "title": "fix(dashboard): Workers active counts every running non-orchestration session (#9230)",
+      "state": "open",
+      "merged": false,
+      "merged_at": null,
+      "mergeable_state": "clean",
+      "html_url": "https://github.com/gastownhall/gascity/pull/9244",
+      "human_review_authors": [],
+      "human_comment_authors": [],
+      "updated_at": "2026-11-18T11:01:32Z"
+    },
+    "9220": {
+      "title": "feat(dashboard): surface open human gates in \"Needs you\" via a dedicated queue",
+      "state": "open",
+      "merged": false,
+      "merged_at": null,
+      "mergeable_state": "clean",
+      "html_url": "https://github.com/gastownhall/gascity/pull/9220",
+      "human_review_authors": [],
+      "human_comment_authors": [],
+      "updated_at": "2026-11-18T11:09:44Z"
+    },
+    "9205": {
+      "title": "fix(bd env): strip inherited BEADS_DOLT_SERVER_DATABASE and _MODE from child envs",
+      "state": "open",
+      "merged": false,
+      "merged_at": null,
+      "mergeable_state": "clean",
+      "html_url": "https://github.com/gastownhall/gascity/pull/9205",
+      "human_review_authors": [],
+      "human_comment_authors": [],
+      "updated_at": "2026-11-18T12:13:10Z"
+    },
+    "9202": {
+      "title": "fix(dispatch): take over an exclusive reservation held by a closed drain",
+      "state": "open",
+      "merged": false,
+      "merged_at": null,
+      "mergeable_state": "clean",
+      "html_url": "https://github.com/gastownhall/gascity/pull/9202",
+      "human_review_authors": [],
+      "human_comment_authors": [],
+      "updated_at": "2026-11-18T14:38:19Z"
+    },
+    "9201": {
+      "title": "fix(hook): give each claim step its own budget so the stop gate cannot starve the CAS",
+      "state": "open",
+      "merged": false,
+      "merged_at": null,
+      "mergeable_state": "clean",
+      "html_url": "https://github.com/gastownhall/gascity/pull/9201",
+      "human_review_authors": [],
+      "human_comment_authors": [
+        "julianknutsen"
+      ],
+      "updated_at": "2026-11-19T14:02:46Z"
+    },
+    "9160": {
+      "title": "fix(api): list a bounded pool's own named session beside its slots",
+      "state": "open",
+      "merged": false,
+      "merged_at": null,
+      "mergeable_state": "clean",
+      "html_url": "https://github.com/gastownhall/gascity/pull/9160",
+      "human_review_authors": [],
+      "human_comment_authors": [],
+      "updated_at": "2026-11-20T21:45:34Z"
+    },
+    "9152": {
+      "title": "fix(api): report an invalid extmsg transcript conversation as 400, not 500",
+      "state": "open",
+      "merged": false,
+      "merged_at": null,
+      "mergeable_state": "clean",
+      "html_url": "https://github.com/gastownhall/gascity/pull/9152",
+      "human_review_authors": [],
+      "human_comment_authors": [],
+      "updated_at": "2026-11-18T21:40:03Z"
+    },
+    "9135": {
+      "title": "fix(opencode): replace preset model ids OpenCode Zen no longer serves",
+      "state": "open",
+      "merged": false,
+      "merged_at": null,
+      "mergeable_state": "clean",
+      "html_url": "https://github.com/gastownhall/gascity/pull/9135",
+      "human_review_authors": [],
+      "human_comment_authors": [],
+      "updated_at": "2026-11-18T21:40:00Z"
+    },
+    "8982": {
+      "title": "fix(api): report no provider for any start_command agent, not just the control dispatcher",
+      "state": "open",
+      "merged": false,
+      "merged_at": null,
+      "mergeable_state": "clean",
+      "html_url": "https://github.com/gastownhall/gascity/pull/8982",
+      "human_review_authors": [],
+      "human_comment_authors": [
+        "kyoto-bonsai"
+      ],
+      "updated_at": "2026-11-09T11:23:22Z"
+    },
+    "8878": {
+      "title": "fix(gc bd): let heartbeat accept bd's own flags, help, and the hb alias",
+      "state": "open",
+      "merged": false,
+      "merged_at": null,
+      "mergeable_state": "clean",
+      "html_url": "https://github.com/gastownhall/gascity/pull/8878",
+      "human_review_authors": [],
+      "human_comment_authors": [
+        "kyoto-bonsai"
+      ],
+      "updated_at": "2026-11-10T02:49:37Z"
+    },
+    "8789": {
+      "title": "fix(gc): namedWorkReady must skip blocked in_progress work beads",
+      "state": "open",
+      "merged": false,
+      "merged_at": null,
+      "mergeable_state": "clean",
+      "html_url": "https://github.com/gastownhall/gascity/pull/8789",
+      "human_review_authors": [],
+      "human_comment_authors": [],
+      "updated_at": "2026-11-03T18:47:26Z"
+    },
+    "8605": {
+      "title": "fix(gc): bound event-order cursor to log head, not 0, on log reset",
+      "state": "open",
+      "merged": false,
+      "merged_at": null,
+      "mergeable_state": "blocked",
+      "html_url": "https://github.com/gastownhall/gascity/pull/8605",
+      "human_review_authors": [
+        "quad341"
+      ],
+      "human_comment_authors": [],
+      "updated_at": "2026-11-28T16:05:30Z"
+    },
+    "8227": {
+      "title": "fix(mail/beadmail): read-mail retention sweep no longer closes a message marked unread after the snapshot",
+      "state": "open",
+      "merged": false,
+      "merged_at": null,
+      "mergeable_state": "unstable",
+      "html_url": "https://github.com/gastownhall/gascity/pull/8227",
+      "human_review_authors": [
+        "quad341"
+      ],
+      "human_comment_authors": [],
+      "updated_at": "2026-11-22T12:44:30Z"
+    },
+    "8070": {
+      "title": "fix(trace): report the specific cap, not no_demand, when a pool with real demand is refused",
+      "state": "open",
+      "merged": false,
+      "merged_at": null,
+      "mergeable_state": "blocked",
+      "html_url": "https://github.com/gastownhall/gascity/pull/8070",
+      "human_review_authors": [],
+      "human_comment_authors": [],
+      "updated_at": "2026-11-22T13:00:53Z"
+    },
+    "8061": {
+      "title": "fix: supervisor launchd throttling (#8015) and reaper's false escalation on bd 1.3.1 single-delete (#8007)",
+      "state": "open",
+      "merged": false,
+      "merged_at": null,
+      "mergeable_state": "clean",
+      "html_url": "https://github.com/gastownhall/gascity/pull/8061",
+      "human_review_authors": [],
+      "human_comment_authors": [],
+      "updated_at": "2026-11-17T04:40:38Z"
+    },
+    "8052": {
+      "title": "docs(wait): document the every-leg-fatal invariant in prepareWaitWakeStateHooked (#7998)",
+      "state": "open",
+      "merged": false,
+      "merged_at": null,
+      "mergeable_state": "blocked",
+      "html_url": "https://github.com/gastownhall/gascity/pull/8052",
+      "human_review_authors": [],
+      "human_comment_authors": [],
+      "updated_at": "2026-11-22T13:01:07Z"
+    },
+    "7524": {
+      "title": "fix(pool): preserve canonical human handoffs",
+      "state": "open",
+      "merged": false,
+      "merged_at": null,
+      "mergeable_state": "blocked",
+      "html_url": "https://github.com/gastownhall/gascity/pull/7524",
+      "human_review_authors": [],
+      "human_comment_authors": [],
+      "updated_at": "2026-11-22T13:01:20Z"
+    },
+    "6410": {
+      "title": "fix(pool): treat a live session's currently_processing_bead_id as first-party proof of ownership",
+      "state": "open",
+      "merged": false,
+      "merged_at": null,
+      "mergeable_state": "blocked",
+      "html_url": "https://github.com/gastownhall/gascity/pull/6410",
+      "human_review_authors": [
+        "quad341"
+      ],
+      "human_comment_authors": [
+        "brandonmartin",
+        "quad341"
+      ],
+      "updated_at": "2026-11-27T16:36:45Z"
+    },
+    "6337": {
+      "title": "fix(hook): close 3 fail-open gaps in hookClaimDirLooksLikeRepo repo-marker detection",
+      "state": "open",
+      "merged": false,
+      "merged_at": null,
+      "mergeable_state": "clean",
+      "html_url": "https://github.com/gastownhall/gascity/pull/6337",
+      "human_review_authors": [],
+      "human_comment_authors": [],
+      "updated_at": "2026-11-22T13:02:26Z"
+    },
+    "6326": {
+      "title": "fix(tmux): corroborate ListRunning's ServerAbsent with a socket observation",
+      "state": "open",
+      "merged": false,
+      "merged_at": null,
+      "mergeable_state": "clean",
+      "html_url": "https://github.com/gastownhall/gascity/pull/6326",
+      "human_review_authors": [],
+      "human_comment_authors": [],
+      "updated_at": "2026-11-22T13:01:59Z"
+    },
+    "6325": {
+      "title": "fix(worktree): stop TestManagedDryRunDoesNotPublishProvenance flaking on transient git lock files",
+      "state": "open",
+      "merged": false,
+      "merged_at": null,
+      "mergeable_state": "clean",
+      "html_url": "https://github.com/gastownhall/gascity/pull/6325",
+      "human_review_authors": [],
+      "human_comment_authors": [],
+      "updated_at": "2026-11-22T13:01:46Z"
+    },
+    "6007": {
+      "title": "fix(beads): consult native-open deferral before dialing the identity probe (#5965)",
+      "state": "open",
+      "merged": false,
+      "merged_at": null,
+      "mergeable_state": "blocked",
+      "html_url": "https://github.com/gastownhall/gascity/pull/6007",
+      "human_review_authors": [],
+      "human_comment_authors": [
+        "A3Ackerman"
+      ],
+      "updated_at": "2026-11-22T13:02:53Z"
+    },
+    "5854": {
+      "title": "chore(api): regenerate generated artifacts for a new GET /sessions ?enrich= query param",
+      "state": "open",
+      "merged": false,
+      "merged_at": null,
+      "mergeable_state": "clean",
+      "html_url": "https://github.com/gastownhall/gascity/pull/5854",
+      "human_review_authors": [],
+      "human_comment_authors": [
+        "quad341"
+      ],
+      "updated_at": "2026-11-17T04:45:03Z"
+    },
+    "5365": {
+      "title": "fix(supervisor): auto-unregister on repeated stale-config load failures (#5313)",
+      "state": "open",
+      "merged": false,
+      "merged_at": null,
+      "mergeable_state": "blocked",
+      "html_url": "https://github.com/gastownhall/gascity/pull/5365",
+      "human_review_authors": [],
+      "human_comment_authors": [
+        "kyoto-bonsai",
+        "quad341"
+      ],
+      "updated_at": "2026-11-23T03:23:20Z"
+    }
+  }
+}

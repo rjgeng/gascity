@@ -1,6 +1,6 @@
 {
   "author": "rjgeng",
-  "generated_at": "2026-12-01T04:46:52Z",
+  "generated_at": "2026-12-01T05:48:05Z",
   "prs": {
     "5365": {
       "html_url": "https://github.com/gastownhall/gascity/pull/5365",
@@ -327,19 +327,6 @@
       "state": "open",
       "title": "fix(events): record the CLI actor as claimed_actor; stored actor is unknown (#9180 option 3)",
       "updated_at": "2026-11-20T20:28:27Z"
-    },
-    "9347": {
-      "html_url": "https://github.com/gastownhall/gascity/pull/9347",
-      "human_comment_authors": [
-        "rjgeng"
-      ],
-      "human_review_authors": [],
-      "mergeable_state": "clean",
-      "merged": false,
-      "merged_at": null,
-      "state": "open",
-      "title": "fix(doctor): kill a pack script's process group when its check times out (#8504)",
-      "updated_at": "2026-12-01T03:41:03Z"
     },
     "9482": {
       "html_url": "https://github.com/gastownhall/gascity/pull/9482",

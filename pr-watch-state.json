@@ -1,6 +1,6 @@
 {
   "author": "rjgeng",
-  "generated_at": "2026-12-01T14:47:12Z",
+  "generated_at": "2026-12-01T15:47:05.091849+00:00",
   "prs": {
     "5365": {
       "html_url": "https://github.com/gastownhall/gascity/pull/5365",
@@ -20,8 +20,7 @@
     "5854": {
       "html_url": "https://github.com/gastownhall/gascity/pull/5854",
       "human_comment_authors": [
-        "quad341",
-        "rjgeng"
+        "quad341"
       ],
       "human_review_authors": [],
       "mergeable_state": "clean",
@@ -35,8 +34,7 @@
     "6007": {
       "html_url": "https://github.com/gastownhall/gascity/pull/6007",
       "human_comment_authors": [
-        "A3Ackerman",
-        "rjgeng"
+        "A3Ackerman"
       ],
       "human_review_authors": [],
       "mergeable_state": "clean",
@@ -87,8 +85,7 @@
       "html_url": "https://github.com/gastownhall/gascity/pull/6410",
       "human_comment_authors": [
         "brandonmartin",
-        "quad341",
-        "rjgeng"
+        "quad341"
       ],
       "human_review_authors": [
         "quad341"
@@ -165,9 +162,7 @@
     },
     "8789": {
       "html_url": "https://github.com/gastownhall/gascity/pull/8789",
-      "human_comment_authors": [
-        "rjgeng"
-      ],
+      "human_comment_authors": [],
       "human_review_authors": [],
       "mergeable_state": "clean",
       "merged": false,
@@ -341,9 +336,7 @@
     },
     "9482": {
       "html_url": "https://github.com/gastownhall/gascity/pull/9482",
-      "human_comment_authors": [
-        "rjgeng"
-      ],
+      "human_comment_authors": [],
       "human_review_authors": [],
       "mergeable_state": "clean",
       "merged": false,
@@ -393,9 +386,7 @@
     },
     "9555": {
       "html_url": "https://github.com/gastownhall/gascity/pull/9555",
-      "human_comment_authors": [
-        "rjgeng"
-      ],
+      "human_comment_authors": [],
       "human_review_authors": [],
       "mergeable_state": "clean",
       "merged": false,
@@ -407,9 +398,7 @@
     },
     "9560": {
       "html_url": "https://github.com/gastownhall/gascity/pull/9560",
-      "human_comment_authors": [
-        "rjgeng"
-      ],
+      "human_comment_authors": [],
       "human_review_authors": [],
       "mergeable_state": "clean",
       "merged": false,

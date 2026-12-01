@@ -1,6 +1,6 @@
 {
   "author": "rjgeng",
-  "generated_at": "2026-12-01T01:49:07Z",
+  "generated_at": "2026-12-01T02:49:23Z",
   "prs": {
     "5365": {
       "html_url": "https://github.com/gastownhall/gascity/pull/5365",
@@ -92,7 +92,7 @@
       "merged_at": null,
       "state": "open",
       "title": "fix(pool): treat a live session's currently_processing_bead_id as first-party proof of ownership",
-      "updated_at": "2026-11-27T16:36:45Z"
+      "updated_at": "2026-12-01T02:21:25Z"
     },
     "7524": {
       "html_url": "https://github.com/gastownhall/gascity/pull/7524",

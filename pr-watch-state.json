@@ -1,6 +1,6 @@
 {
   "author": "rjgeng",
-  "generated_at": "2026-12-02T03:48:28.334928+00:00",
+  "generated_at": "2026-12-02T04:47:18.313600+00:00",
   "prs": {
     "5365": {
       "number": 5365,
@@ -27,8 +27,7 @@
       "mergeable_state": "clean",
       "updated_at": "2026-11-17T04:45:03Z",
       "human_comment_authors": [
-        "quad341",
-        "rjgeng"
+        "quad341"
       ],
       "human_review_authors": []
     },
@@ -42,8 +41,7 @@
       "mergeable_state": "clean",
       "updated_at": "2026-11-29T15:19:52Z",
       "human_comment_authors": [
-        "A3Ackerman",
-        "rjgeng"
+        "A3Ackerman"
       ],
       "human_review_authors": []
     },
@@ -94,8 +92,7 @@
       "updated_at": "2026-12-01T02:21:25Z",
       "human_comment_authors": [
         "brandonmartin",
-        "quad341",
-        "rjgeng"
+        "quad341"
       ],
       "human_review_authors": [
         "quad341"
@@ -172,9 +169,7 @@
       "merged_at": null,
       "mergeable_state": "clean",
       "updated_at": "2026-11-03T18:47:26Z",
-      "human_comment_authors": [
-        "rjgeng"
-      ],
+      "human_comment_authors": [],
       "human_review_authors": []
     },
     "8878": {
@@ -348,9 +343,7 @@
       "merged_at": null,
       "mergeable_state": "clean",
       "updated_at": "2026-11-29T15:19:36Z",
-      "human_comment_authors": [
-        "rjgeng"
-      ],
+      "human_comment_authors": [],
       "human_review_authors": []
     },
     "9516": {
@@ -387,9 +380,11 @@
       "merged": false,
       "merged_at": null,
       "mergeable_state": "clean",
-      "updated_at": "2026-11-27T19:11:10Z",
+      "updated_at": "2026-12-02T04:12:53Z",
       "human_comment_authors": [],
-      "human_review_authors": []
+      "human_review_authors": [
+        "kyoto-bonsai"
+      ]
     },
     "9555": {
       "number": 9555,
@@ -400,9 +395,7 @@
       "merged_at": null,
       "mergeable_state": "clean",
       "updated_at": "2026-11-28T03:25:16Z",
-      "human_comment_authors": [
-        "rjgeng"
-      ],
+      "human_comment_authors": [],
       "human_review_authors": []
     },
     "9560": {
@@ -414,9 +407,7 @@
       "merged_at": null,
       "mergeable_state": "clean",
       "updated_at": "2026-11-29T15:13:37Z",
-      "human_comment_authors": [
-        "rjgeng"
-      ],
+      "human_comment_authors": [],
       "human_review_authors": []
     }
   }

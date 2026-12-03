@@ -494,9 +494,7 @@
       "human_review_authors": [
         "rjgeng"
       ],
-      "human_review_comment_authors": [
-        "Copilot"
-      ]
+      "human_review_comment_authors": []
     },
     "5365": {
       "number": 5365,
@@ -517,5 +515,5 @@
       "human_review_comment_authors": []
     }
   },
-  "generated_at": "2026-12-03T18:49:44Z"
+  "generated_at": "2026-12-03T19:48:20Z"
 }

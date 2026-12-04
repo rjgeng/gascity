@@ -1,6 +1,6 @@
 {
   "author": "rjgeng",
-  "generated_at": "2026-12-04T13:51:04Z",
+  "generated_at": "2026-12-04T14:47:04Z",
   "prs": {
     "5365": {
       "number": 5365,
@@ -331,7 +331,7 @@
       "state": "open",
       "merged": false,
       "merged_at": null,
-      "mergeable_state": "clean",
+      "mergeable_state": "unknown",
       "updated_at": "2026-11-20T04:26:09Z",
       "human_comment_authors": [],
       "human_review_authors": [],
@@ -344,7 +344,7 @@
       "state": "open",
       "merged": false,
       "merged_at": null,
-      "mergeable_state": "clean",
+      "mergeable_state": "unknown",
       "updated_at": "2026-11-20T04:26:06Z",
       "human_comment_authors": [],
       "human_review_authors": [],
@@ -357,7 +357,7 @@
       "state": "open",
       "merged": false,
       "merged_at": null,
-      "mergeable_state": "clean",
+      "mergeable_state": "unknown",
       "updated_at": "2026-11-20T20:28:27Z",
       "human_comment_authors": [],
       "human_review_authors": [],
@@ -370,7 +370,7 @@
       "state": "open",
       "merged": false,
       "merged_at": null,
-      "mergeable_state": "clean",
+      "mergeable_state": "unknown",
       "updated_at": "2026-11-29T15:19:36Z",
       "human_comment_authors": [],
       "human_review_authors": [],
@@ -383,7 +383,7 @@
       "state": "open",
       "merged": false,
       "merged_at": null,
-      "mergeable_state": "clean",
+      "mergeable_state": "unknown",
       "updated_at": "2026-12-02T12:15:24Z",
       "human_comment_authors": [],
       "human_review_authors": [],
@@ -396,7 +396,7 @@
       "state": "open",
       "merged": false,
       "merged_at": null,
-      "mergeable_state": "clean",
+      "mergeable_state": "unknown",
       "updated_at": "2026-11-27T13:40:26Z",
       "human_comment_authors": [
         "julianknutsen"

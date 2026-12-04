@@ -1,6 +1,6 @@
 {
   "author": "rjgeng",
-  "generated_at": "2026-12-04T11:50:12Z",
+  "generated_at": "2026-12-04T12:49:27Z",
   "prs": {
     "5365": {
       "number": 5365,
@@ -101,10 +101,11 @@
         "quad341"
       ],
       "human_review_authors": [
-        "kyoto-bonsai",
         "quad341"
       ],
-      "human_review_comment_authors": []
+      "human_review_comment_authors": [
+        "kyoto-bonsai"
+      ]
     },
     "7524": {
       "number": 7524,
@@ -414,10 +415,10 @@
       "mergeable_state": "clean",
       "updated_at": "2026-12-02T04:12:53Z",
       "human_comment_authors": [],
-      "human_review_authors": [
+      "human_review_authors": [],
+      "human_review_comment_authors": [
         "kyoto-bonsai"
-      ],
-      "human_review_comment_authors": []
+      ]
     },
     "9555": {
       "number": 9555,

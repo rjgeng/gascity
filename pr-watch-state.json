@@ -1,6 +1,6 @@
 {
   "author": "rjgeng",
-  "generated_at": "2026-12-05T19:47:28Z",
+  "generated_at": "2026-12-05T20:46:33Z",
   "prs": {
     "5365": {
       "number": 5365,
@@ -412,7 +412,7 @@
       "merged": false,
       "merged_at": null,
       "mergeable_state": "clean",
-      "updated_at": "2026-12-04T13:17:08Z",
+      "updated_at": "2026-12-05T20:25:20Z",
       "human_comment_authors": [],
       "human_review_authors": [
         "kyoto-bonsai"

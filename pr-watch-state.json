@@ -1,6 +1,6 @@
 {
   "author": "rjgeng",
-  "generated_at": "2026-12-05T18:50:14Z",
+  "generated_at": "2026-12-05T19:47:28Z",
   "prs": {
     "5365": {
       "number": 5365,
@@ -28,8 +28,7 @@
       "mergeable_state": "dirty",
       "updated_at": "2026-11-17T04:45:03Z",
       "human_comment_authors": [
-        "quad341",
-        "rjgeng"
+        "quad341"
       ],
       "human_review_authors": [],
       "human_review_comment_authors": []
@@ -44,8 +43,7 @@
       "mergeable_state": "clean",
       "updated_at": "2026-11-29T15:19:52Z",
       "human_comment_authors": [
-        "A3Ackerman",
-        "rjgeng"
+        "A3Ackerman"
       ],
       "human_review_authors": [],
       "human_review_comment_authors": []
@@ -100,8 +98,7 @@
       "updated_at": "2026-12-03T17:22:15Z",
       "human_comment_authors": [
         "brandonmartin",
-        "quad341",
-        "rjgeng"
+        "quad341"
       ],
       "human_review_authors": [
         "kyoto-bonsai",
@@ -186,8 +183,7 @@
       "mergeable_state": "clean",
       "updated_at": "2026-12-04T03:43:20Z",
       "human_comment_authors": [
-        "quad341",
-        "rjgeng"
+        "quad341"
       ],
       "human_review_authors": [],
       "human_review_comment_authors": []
@@ -376,9 +372,7 @@
       "merged_at": null,
       "mergeable_state": "clean",
       "updated_at": "2026-11-29T15:19:36Z",
-      "human_comment_authors": [
-        "rjgeng"
-      ],
+      "human_comment_authors": [],
       "human_review_authors": [],
       "human_review_comment_authors": []
     },
@@ -434,9 +428,7 @@
       "merged_at": null,
       "mergeable_state": "clean",
       "updated_at": "2026-11-28T03:25:16Z",
-      "human_comment_authors": [
-        "rjgeng"
-      ],
+      "human_comment_authors": [],
       "human_review_authors": [],
       "human_review_comment_authors": []
     },
@@ -449,9 +441,7 @@
       "merged_at": null,
       "mergeable_state": "clean",
       "updated_at": "2026-11-29T15:13:37Z",
-      "human_comment_authors": [
-        "rjgeng"
-      ],
+      "human_comment_authors": [],
       "human_review_authors": [],
       "human_review_comment_authors": []
     }

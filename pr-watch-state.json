@@ -1,6 +1,6 @@
 {
   "author": "rjgeng",
-  "generated_at": "2026-12-06T18:50:14Z",
+  "generated_at": "2026-12-06T19:47:23Z",
   "prs": {
     "5365": {
       "html_url": "https://github.com/gastownhall/gascity/pull/5365",
@@ -408,7 +408,9 @@
     },
     "9546": {
       "html_url": "https://github.com/gastownhall/gascity/pull/9546",
-      "human_comment_authors": [],
+      "human_comment_authors": [
+        "kyoto-bonsai"
+      ],
       "human_review_authors": [
         "kyoto-bonsai"
       ],
@@ -419,7 +421,7 @@
       "number": 9546,
       "state": "open",
       "title": "fix(supervisor): refuse shell-only provider routing names on install",
-      "updated_at": "2026-12-06T12:35:12Z"
+      "updated_at": "2026-12-06T19:13:37Z"
     },
     "9555": {
       "html_url": "https://github.com/gastownhall/gascity/pull/9555",

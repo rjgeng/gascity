@@ -1,6 +1,6 @@
 {
   "author": "rjgeng",
-  "generated_at": "2026-12-06T02:48:26Z",
+  "generated_at": "2026-12-06T03:46:27Z",
   "prs": {
     "5365": {
       "number": 5365,
@@ -94,7 +94,7 @@
       "state": "open",
       "merged": false,
       "merged_at": null,
-      "mergeable_state": "blocked",
+      "mergeable_state": "dirty",
       "updated_at": "2026-12-03T17:22:15Z",
       "human_comment_authors": [
         "brandonmartin",

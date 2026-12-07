@@ -1,6 +1,6 @@
 {
   "author": "rjgeng",
-  "generated_at": "2026-12-07T18:50:17Z",
+  "generated_at": "2026-12-07T19:50:21Z",
   "prs": {
     "5365": {
       "number": 5365,
@@ -143,9 +143,9 @@
       "state": "open",
       "merged": false,
       "merged_at": null,
-      "mergeable_state": "clean",
+      "mergeable_state": "blocked",
       "html_url": "https://github.com/gastownhall/gascity/pull/8052",
-      "updated_at": "2026-12-06T17:00:01Z",
+      "updated_at": "2026-12-07T19:35:25Z",
       "human_review_authors": [
         "kyoto-bonsai",
         "rjgeng"
@@ -475,7 +475,7 @@
       "merged_at": null,
       "mergeable_state": "clean",
       "html_url": "https://github.com/gastownhall/gascity/pull/9546",
-      "updated_at": "2026-12-06T19:13:37Z",
+      "updated_at": "2026-12-07T19:35:23Z",
       "human_review_authors": [
         "kyoto-bonsai",
         "rjgeng"

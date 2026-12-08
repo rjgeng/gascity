@@ -1,6 +1,6 @@
 {
   "author": "rjgeng",
-  "generated_at": "2026-12-08T03:46:33Z",
+  "generated_at": "2026-12-08T04:46:10Z",
   "prs": {
     "9877": {
       "number": 9877,
@@ -57,7 +57,7 @@
       "merged_at": null,
       "mergeable_state": "clean",
       "html_url": "https://github.com/gastownhall/gascity/pull/9546",
-      "updated_at": "2026-12-07T23:26:05Z",
+      "updated_at": "2026-12-08T03:58:54Z",
       "human_review_authors": [
         "kyoto-bonsai",
         "rjgeng"

@@ -1,6 +1,6 @@
 {
   "author": "rjgeng",
-  "generated_at": "2026-12-09T11:49:25Z",
+  "generated_at": "2026-12-09T12:46:16Z",
   "prs": {
     "5365": {
       "number": 5365,
@@ -15,9 +15,7 @@
         "kyoto-bonsai",
         "quad341"
       ],
-      "human_review_authors": [
-        "rjgeng"
-      ],
+      "human_review_authors": [],
       "human_review_comment_authors": []
     },
     "5854": {
@@ -33,9 +31,7 @@
         "quad341",
         "rjgeng"
       ],
-      "human_review_authors": [
-        "rjgeng"
-      ],
+      "human_review_authors": [],
       "human_review_comment_authors": []
     },
     "6007": {
@@ -51,9 +47,7 @@
         "A3Ackerman",
         "rjgeng"
       ],
-      "human_review_authors": [
-        "rjgeng"
-      ],
+      "human_review_authors": [],
       "human_review_comment_authors": []
     },
     "6325": {
@@ -66,9 +60,7 @@
       "updated_at": "2026-11-22T13:01:46Z",
       "html_url": "https://github.com/gastownhall/gascity/pull/6325",
       "human_comment_authors": [],
-      "human_review_authors": [
-        "rjgeng"
-      ],
+      "human_review_authors": [],
       "human_review_comment_authors": []
     },
     "6326": {
@@ -81,9 +73,7 @@
       "updated_at": "2026-11-22T13:01:59Z",
       "html_url": "https://github.com/gastownhall/gascity/pull/6326",
       "human_comment_authors": [],
-      "human_review_authors": [
-        "rjgeng"
-      ],
+      "human_review_authors": [],
       "human_review_comment_authors": []
     },
     "6337": {
@@ -96,9 +86,7 @@
       "updated_at": "2026-11-22T13:02:26Z",
       "html_url": "https://github.com/gastownhall/gascity/pull/6337",
       "human_comment_authors": [],
-      "human_review_authors": [
-        "rjgeng"
-      ],
+      "human_review_authors": [],
       "human_review_comment_authors": []
     },
     "6410": {
@@ -117,8 +105,7 @@
       ],
       "human_review_authors": [
         "kyoto-bonsai",
-        "quad341",
-        "rjgeng"
+        "quad341"
       ],
       "human_review_comment_authors": []
     },
@@ -132,9 +119,7 @@
       "updated_at": "2026-11-29T16:34:19Z",
       "html_url": "https://github.com/gastownhall/gascity/pull/7524",
       "human_comment_authors": [],
-      "human_review_authors": [
-        "rjgeng"
-      ],
+      "human_review_authors": [],
       "human_review_comment_authors": []
     },
     "8052": {
@@ -150,8 +135,7 @@
         "kyoto-bonsai"
       ],
       "human_review_authors": [
-        "kyoto-bonsai",
-        "rjgeng"
+        "kyoto-bonsai"
       ],
       "human_review_comment_authors": []
     },
@@ -165,9 +149,7 @@
       "updated_at": "2026-11-17T04:40:38Z",
       "html_url": "https://github.com/gastownhall/gascity/pull/8061",
       "human_comment_authors": [],
-      "human_review_authors": [
-        "rjgeng"
-      ],
+      "human_review_authors": [],
       "human_review_comment_authors": []
     },
     "8070": {
@@ -180,9 +162,7 @@
       "updated_at": "2026-11-29T15:19:40Z",
       "html_url": "https://github.com/gastownhall/gascity/pull/8070",
       "human_comment_authors": [],
-      "human_review_authors": [
-        "rjgeng"
-      ],
+      "human_review_authors": [],
       "human_review_comment_authors": []
     },
     "8227": {
@@ -196,8 +176,7 @@
       "html_url": "https://github.com/gastownhall/gascity/pull/8227",
       "human_comment_authors": [],
       "human_review_authors": [
-        "quad341",
-        "rjgeng"
+        "quad341"
       ],
       "human_review_comment_authors": []
     },
@@ -214,9 +193,7 @@
         "quad341",
         "rjgeng"
       ],
-      "human_review_authors": [
-        "rjgeng"
-      ],
+      "human_review_authors": [],
       "human_review_comment_authors": []
     },
     "8878": {
@@ -231,9 +208,7 @@
       "human_comment_authors": [
         "kyoto-bonsai"
       ],
-      "human_review_authors": [
-        "rjgeng"
-      ],
+      "human_review_authors": [],
       "human_review_comment_authors": []
     },
     "8982": {
@@ -248,9 +223,7 @@
       "human_comment_authors": [
         "kyoto-bonsai"
       ],
-      "human_review_authors": [
-        "rjgeng"
-      ],
+      "human_review_authors": [],
       "human_review_comment_authors": []
     },
     "9135": {
@@ -263,9 +236,7 @@
       "updated_at": "2026-11-18T21:40:00Z",
       "html_url": "https://github.com/gastownhall/gascity/pull/9135",
       "human_comment_authors": [],
-      "human_review_authors": [
-        "rjgeng"
-      ],
+      "human_review_authors": [],
       "human_review_comment_authors": []
     },
     "9152": {
@@ -278,9 +249,7 @@
       "updated_at": "2026-11-18T21:40:03Z",
       "html_url": "https://github.com/gastownhall/gascity/pull/9152",
       "human_comment_authors": [],
-      "human_review_authors": [
-        "rjgeng"
-      ],
+      "human_review_authors": [],
       "human_review_comment_authors": []
     },
     "9160": {
@@ -293,9 +262,7 @@
       "updated_at": "2026-11-20T21:45:34Z",
       "html_url": "https://github.com/gastownhall/gascity/pull/9160",
       "human_comment_authors": [],
-      "human_review_authors": [
-        "rjgeng"
-      ],
+      "human_review_authors": [],
       "human_review_comment_authors": []
     },
     "9201": {
@@ -310,9 +277,7 @@
       "human_comment_authors": [
         "julianknutsen"
       ],
-      "human_review_authors": [
-        "rjgeng"
-      ],
+      "human_review_authors": [],
       "human_review_comment_authors": []
     },
     "9202": {
@@ -325,9 +290,7 @@
       "updated_at": "2026-11-18T14:38:19Z",
       "html_url": "https://github.com/gastownhall/gascity/pull/9202",
       "human_comment_authors": [],
-      "human_review_authors": [
-        "rjgeng"
-      ],
+      "human_review_authors": [],
       "human_review_comment_authors": []
     },
     "9205": {
@@ -340,9 +303,7 @@
       "updated_at": "2026-11-18T12:13:10Z",
       "html_url": "https://github.com/gastownhall/gascity/pull/9205",
       "human_comment_authors": [],
-      "human_review_authors": [
-        "rjgeng"
-      ],
+      "human_review_authors": [],
       "human_review_comment_authors": []
     },
     "9220": {
@@ -355,9 +316,7 @@
       "updated_at": "2026-11-18T11:09:44Z",
       "html_url": "https://github.com/gastownhall/gascity/pull/9220",
       "human_comment_authors": [],
-      "human_review_authors": [
-        "rjgeng"
-      ],
+      "human_review_authors": [],
       "human_review_comment_authors": []
     },
     "9244": {
@@ -370,9 +329,7 @@
       "updated_at": "2026-11-18T11:01:32Z",
       "html_url": "https://github.com/gastownhall/gascity/pull/9244",
       "human_comment_authors": [],
-      "human_review_authors": [
-        "rjgeng"
-      ],
+      "human_review_authors": [],
       "human_review_comment_authors": []
     },
     "9318": {
@@ -385,9 +342,7 @@
       "updated_at": "2026-11-20T04:26:09Z",
       "html_url": "https://github.com/gastownhall/gascity/pull/9318",
       "human_comment_authors": [],
-      "human_review_authors": [
-        "rjgeng"
-      ],
+      "human_review_authors": [],
       "human_review_comment_authors": []
     },
     "9319": {
@@ -400,9 +355,7 @@
       "updated_at": "2026-11-20T04:26:06Z",
       "html_url": "https://github.com/gastownhall/gascity/pull/9319",
       "human_comment_authors": [],
-      "human_review_authors": [
-        "rjgeng"
-      ],
+      "human_review_authors": [],
       "human_review_comment_authors": []
     },
     "9340": {
@@ -415,9 +368,7 @@
       "updated_at": "2026-11-20T20:28:27Z",
       "html_url": "https://github.com/gastownhall/gascity/pull/9340",
       "human_comment_authors": [],
-      "human_review_authors": [
-        "rjgeng"
-      ],
+      "human_review_authors": [],
       "human_review_comment_authors": []
     },
     "9482": {
@@ -432,9 +383,7 @@
       "human_comment_authors": [
         "rjgeng"
       ],
-      "human_review_authors": [
-        "rjgeng"
-      ],
+      "human_review_authors": [],
       "human_review_comment_authors": []
     },
     "9516": {
@@ -447,9 +396,7 @@
       "updated_at": "2026-12-02T12:15:24Z",
       "html_url": "https://github.com/gastownhall/gascity/pull/9516",
       "human_comment_authors": [],
-      "human_review_authors": [
-        "rjgeng"
-      ],
+      "human_review_authors": [],
       "human_review_comment_authors": []
     },
     "9517": {
@@ -464,9 +411,7 @@
       "human_comment_authors": [
         "julianknutsen"
       ],
-      "human_review_authors": [
-        "rjgeng"
-      ],
+      "human_review_authors": [],
       "human_review_comment_authors": []
     },
     "9546": {
@@ -500,9 +445,7 @@
       "human_comment_authors": [
         "rjgeng"
       ],
-      "human_review_authors": [
-        "rjgeng"
-      ],
+      "human_review_authors": [],
       "human_review_comment_authors": []
     },
     "9560": {
@@ -517,9 +460,7 @@
       "human_comment_authors": [
         "rjgeng"
       ],
-      "human_review_authors": [
-        "rjgeng"
-      ],
+      "human_review_authors": [],
       "human_review_comment_authors": []
     },
     "9877": {

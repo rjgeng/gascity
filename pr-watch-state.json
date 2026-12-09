@@ -1,6 +1,6 @@
 {
   "author": "rjgeng",
-  "generated_at": "2026-12-09T17:46:03Z",
+  "generated_at": "2026-12-09T18:49:02Z",
   "prs": {
     "5365": {
       "html_url": "https://github.com/gastownhall/gascity/pull/5365",
@@ -21,7 +21,8 @@
     "5854": {
       "html_url": "https://github.com/gastownhall/gascity/pull/5854",
       "human_comment_authors": [
-        "quad341"
+        "quad341",
+        "rjgeng"
       ],
       "human_review_authors": [],
       "human_review_comment_authors": [],
@@ -36,7 +37,8 @@
     "6007": {
       "html_url": "https://github.com/gastownhall/gascity/pull/6007",
       "human_comment_authors": [
-        "A3Ackerman"
+        "A3Ackerman",
+        "rjgeng"
       ],
       "human_review_authors": [],
       "human_review_comment_authors": [],
@@ -91,7 +93,8 @@
       "html_url": "https://github.com/gastownhall/gascity/pull/6410",
       "human_comment_authors": [
         "brandonmartin",
-        "quad341"
+        "quad341",
+        "rjgeng"
       ],
       "human_review_authors": [
         "kyoto-bonsai",
@@ -180,7 +183,8 @@
     "8789": {
       "html_url": "https://github.com/gastownhall/gascity/pull/8789",
       "human_comment_authors": [
-        "quad341"
+        "quad341",
+        "rjgeng"
       ],
       "human_review_authors": [],
       "human_review_comment_authors": [],
@@ -369,7 +373,9 @@
     },
     "9482": {
       "html_url": "https://github.com/gastownhall/gascity/pull/9482",
-      "human_comment_authors": [],
+      "human_comment_authors": [
+        "rjgeng"
+      ],
       "human_review_authors": [],
       "human_review_comment_authors": [],
       "mergeable_state": "clean",
@@ -411,10 +417,12 @@
     "9546": {
       "html_url": "https://github.com/gastownhall/gascity/pull/9546",
       "human_comment_authors": [
-        "kyoto-bonsai"
+        "kyoto-bonsai",
+        "rjgeng"
       ],
       "human_review_authors": [
-        "kyoto-bonsai"
+        "kyoto-bonsai",
+        "rjgeng"
       ],
       "human_review_comment_authors": [],
       "mergeable_state": "clean",
@@ -427,7 +435,9 @@
     },
     "9555": {
       "html_url": "https://github.com/gastownhall/gascity/pull/9555",
-      "human_comment_authors": [],
+      "human_comment_authors": [
+        "rjgeng"
+      ],
       "human_review_authors": [],
       "human_review_comment_authors": [],
       "mergeable_state": "clean",
@@ -440,7 +450,9 @@
     },
     "9560": {
       "html_url": "https://github.com/gastownhall/gascity/pull/9560",
-      "human_comment_authors": [],
+      "human_comment_authors": [
+        "rjgeng"
+      ],
       "human_review_authors": [],
       "human_review_comment_authors": [],
       "mergeable_state": "clean",

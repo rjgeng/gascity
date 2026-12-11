@@ -1,57 +1,356 @@
 {
   "author": "rjgeng",
-  "generated_at": "2026-12-11T09:48:54Z",
+  "generated_at": "2026-12-11T10:50:13Z",
   "prs": {
-    "5365": {
-      "number": 5365,
-      "title": "fix(supervisor): auto-unregister on repeated stale-config load failures (#5313)",
-      "html_url": "https://github.com/gastownhall/gascity/pull/5365",
+    "9877": {
+      "number": 9877,
+      "title": "fix(orders): pass the event provider to the dispatch gate's event cursor",
+      "html_url": "https://github.com/gastownhall/gascity/pull/9877",
+      "state": "open",
+      "merged": false,
+      "merged_at": null,
+      "mergeable_state": "clean",
+      "human_review_authors": [],
+      "human_review_comment_authors": [],
+      "human_comment_authors": [],
+      "updated_at": "2026-12-11T03:31:05Z"
+    },
+    "9560": {
+      "number": 9560,
+      "title": "fix(dolt): mol-dog-backup exits non-zero when a database fails to sync",
+      "html_url": "https://github.com/gastownhall/gascity/pull/9560",
+      "state": "open",
+      "merged": false,
+      "merged_at": null,
+      "mergeable_state": "clean",
+      "human_review_authors": [],
+      "human_review_comment_authors": [],
+      "human_comment_authors": [],
+      "updated_at": "2026-11-29T15:13:37Z"
+    },
+    "9555": {
+      "number": 9555,
+      "title": "test(cmd/gc): give the default-branch probe tests a deadline a cold git start can meet",
+      "html_url": "https://github.com/gastownhall/gascity/pull/9555",
+      "state": "open",
+      "merged": false,
+      "merged_at": null,
+      "mergeable_state": "clean",
+      "human_review_authors": [],
+      "human_review_comment_authors": [],
+      "human_comment_authors": [],
+      "updated_at": "2026-11-28T03:25:16Z"
+    },
+    "9546": {
+      "number": 9546,
+      "title": "fix(supervisor): refuse shell-only provider routing names on install",
+      "html_url": "https://github.com/gastownhall/gascity/pull/9546",
+      "state": "open",
+      "merged": false,
+      "merged_at": null,
+      "mergeable_state": "clean",
+      "human_review_authors": [
+        "kyoto-bonsai"
+      ],
+      "human_review_comment_authors": [],
+      "human_comment_authors": [
+        "kyoto-bonsai"
+      ],
+      "updated_at": "2026-12-08T12:08:19Z"
+    },
+    "9517": {
+      "number": 9517,
+      "title": "fix(dispatch): settle a scope body as fail when a member closes after a sibling failed (#9507)",
+      "html_url": "https://github.com/gastownhall/gascity/pull/9517",
+      "state": "open",
+      "merged": false,
+      "merged_at": null,
+      "mergeable_state": "clean",
+      "human_review_authors": [],
+      "human_review_comment_authors": [],
+      "human_comment_authors": [
+        "julianknutsen"
+      ],
+      "updated_at": "2026-11-27T13:40:26Z"
+    },
+    "9516": {
+      "number": 9516,
+      "title": "fix(config): let a session see a wisp it already claimed (#9442)",
+      "html_url": "https://github.com/gastownhall/gascity/pull/9516",
+      "state": "open",
+      "merged": false,
+      "merged_at": null,
+      "mergeable_state": "clean",
+      "human_review_authors": [],
+      "human_review_comment_authors": [],
+      "human_comment_authors": [],
+      "updated_at": "2026-12-02T12:15:24Z"
+    },
+    "9482": {
+      "number": 9482,
+      "title": "cmd/gc: use the endpoint-keyed Dolt password for the direct probe (9402)",
+      "html_url": "https://github.com/gastownhall/gascity/pull/9482",
+      "state": "open",
+      "merged": false,
+      "merged_at": null,
+      "mergeable_state": "clean",
+      "human_review_authors": [],
+      "human_review_comment_authors": [],
+      "human_comment_authors": [],
+      "updated_at": "2026-11-29T15:19:36Z"
+    },
+    "9340": {
+      "number": 9340,
+      "title": "fix(events): record the CLI actor as claimed_actor; stored actor is unknown (#9180 option 3)",
+      "html_url": "https://github.com/gastownhall/gascity/pull/9340",
+      "state": "open",
+      "merged": false,
+      "merged_at": null,
+      "mergeable_state": "clean",
+      "human_review_authors": [],
+      "human_review_comment_authors": [],
+      "human_comment_authors": [],
+      "updated_at": "2026-11-20T20:28:27Z"
+    },
+    "9319": {
+      "number": 9319,
+      "title": "fix(dashboard): Workers active counts every running non-orchestration session (#9230)",
+      "html_url": "https://github.com/gastownhall/gascity/pull/9319",
       "state": "open",
       "merged": false,
       "merged_at": null,
       "mergeable_state": "dirty",
       "human_review_authors": [],
       "human_review_comment_authors": [],
-      "human_comment_authors": [
-        "kyoto-bonsai",
-        "quad341"
-      ],
-      "updated_at": "2026-11-29T17:22:23Z"
+      "human_comment_authors": [],
+      "updated_at": "2026-11-20T04:26:06Z"
     },
-    "5854": {
-      "number": 5854,
-      "title": "chore(api): regenerate generated artifacts for a new GET /sessions ?enrich= query param",
-      "html_url": "https://github.com/gastownhall/gascity/pull/5854",
+    "9318": {
+      "number": 9318,
+      "title": "fix(events): verified principal sets the supervisor API event actor (#9180 option A)",
+      "html_url": "https://github.com/gastownhall/gascity/pull/9318",
+      "state": "open",
+      "merged": false,
+      "merged_at": null,
+      "mergeable_state": "clean",
+      "human_review_authors": [],
+      "human_review_comment_authors": [],
+      "human_comment_authors": [],
+      "updated_at": "2026-11-20T04:26:09Z"
+    },
+    "9244": {
+      "number": 9244,
+      "title": "fix(dashboard): Workers active counts every running non-orchestration session (#9230)",
+      "html_url": "https://github.com/gastownhall/gascity/pull/9244",
       "state": "open",
       "merged": false,
       "merged_at": null,
       "mergeable_state": "dirty",
       "human_review_authors": [],
       "human_review_comment_authors": [],
+      "human_comment_authors": [],
+      "updated_at": "2026-11-18T11:01:32Z"
+    },
+    "9220": {
+      "number": 9220,
+      "title": "feat(dashboard): surface open human gates in \"Needs you\" via a dedicated queue",
+      "html_url": "https://github.com/gastownhall/gascity/pull/9220",
+      "state": "open",
+      "merged": false,
+      "merged_at": null,
+      "mergeable_state": "dirty",
+      "human_review_authors": [],
+      "human_review_comment_authors": [],
+      "human_comment_authors": [],
+      "updated_at": "2026-11-18T11:09:44Z"
+    },
+    "9205": {
+      "number": 9205,
+      "title": "fix(bd env): strip inherited BEADS_DOLT_SERVER_DATABASE and _MODE from child envs",
+      "html_url": "https://github.com/gastownhall/gascity/pull/9205",
+      "state": "open",
+      "merged": false,
+      "merged_at": null,
+      "mergeable_state": "clean",
+      "human_review_authors": [],
+      "human_review_comment_authors": [],
+      "human_comment_authors": [],
+      "updated_at": "2026-11-18T12:13:10Z"
+    },
+    "9202": {
+      "number": 9202,
+      "title": "fix(dispatch): take over an exclusive reservation held by a closed drain",
+      "html_url": "https://github.com/gastownhall/gascity/pull/9202",
+      "state": "open",
+      "merged": false,
+      "merged_at": null,
+      "mergeable_state": "clean",
+      "human_review_authors": [],
+      "human_review_comment_authors": [],
+      "human_comment_authors": [],
+      "updated_at": "2026-11-18T14:38:19Z"
+    },
+    "9201": {
+      "number": 9201,
+      "title": "fix(hook): give each claim step its own budget so the stop gate cannot starve the CAS",
+      "html_url": "https://github.com/gastownhall/gascity/pull/9201",
+      "state": "open",
+      "merged": false,
+      "merged_at": null,
+      "mergeable_state": "clean",
+      "human_review_authors": [],
+      "human_review_comment_authors": [],
+      "human_comment_authors": [
+        "julianknutsen"
+      ],
+      "updated_at": "2026-12-11T10:31:27Z"
+    },
+    "9160": {
+      "number": 9160,
+      "title": "fix(api): list a bounded pool's own named session beside its slots",
+      "html_url": "https://github.com/gastownhall/gascity/pull/9160",
+      "state": "open",
+      "merged": false,
+      "merged_at": null,
+      "mergeable_state": "clean",
+      "human_review_authors": [],
+      "human_review_comment_authors": [],
+      "human_comment_authors": [],
+      "updated_at": "2026-11-20T21:45:34Z"
+    },
+    "9152": {
+      "number": 9152,
+      "title": "fix(api): report an invalid extmsg transcript conversation as 400, not 500",
+      "html_url": "https://github.com/gastownhall/gascity/pull/9152",
+      "state": "open",
+      "merged": false,
+      "merged_at": null,
+      "mergeable_state": "clean",
+      "human_review_authors": [],
+      "human_review_comment_authors": [],
+      "human_comment_authors": [],
+      "updated_at": "2026-11-18T21:40:03Z"
+    },
+    "9135": {
+      "number": 9135,
+      "title": "fix(opencode): replace preset model ids OpenCode Zen no longer serves",
+      "html_url": "https://github.com/gastownhall/gascity/pull/9135",
+      "state": "open",
+      "merged": false,
+      "merged_at": null,
+      "mergeable_state": "clean",
+      "human_review_authors": [],
+      "human_review_comment_authors": [],
+      "human_comment_authors": [],
+      "updated_at": "2026-11-18T21:40:00Z"
+    },
+    "8982": {
+      "number": 8982,
+      "title": "fix(api): report no provider for any start_command agent, not just the control dispatcher",
+      "html_url": "https://github.com/gastownhall/gascity/pull/8982",
+      "state": "open",
+      "merged": false,
+      "merged_at": null,
+      "mergeable_state": "clean",
+      "human_review_authors": [],
+      "human_review_comment_authors": [],
+      "human_comment_authors": [
+        "kyoto-bonsai"
+      ],
+      "updated_at": "2026-12-06T14:37:53Z"
+    },
+    "8878": {
+      "number": 8878,
+      "title": "fix(gc bd): let heartbeat accept bd's own flags, help, and the hb alias",
+      "html_url": "https://github.com/gastownhall/gascity/pull/8878",
+      "state": "open",
+      "merged": false,
+      "merged_at": null,
+      "mergeable_state": "clean",
+      "human_review_authors": [],
+      "human_review_comment_authors": [],
+      "human_comment_authors": [
+        "kyoto-bonsai"
+      ],
+      "updated_at": "2026-11-10T02:49:37Z"
+    },
+    "8789": {
+      "number": 8789,
+      "title": "fix(gc): namedWorkReady must skip blocked in_progress work beads",
+      "html_url": "https://github.com/gastownhall/gascity/pull/8789",
+      "state": "open",
+      "merged": false,
+      "merged_at": null,
+      "mergeable_state": "clean",
+      "human_review_authors": [],
+      "human_review_comment_authors": [],
       "human_comment_authors": [
         "quad341"
       ],
-      "updated_at": "2026-11-17T04:45:03Z"
+      "updated_at": "2026-12-04T03:43:20Z"
     },
-    "6007": {
-      "number": 6007,
-      "title": "fix(beads): consult native-open deferral before dialing the identity probe (#5965)",
-      "html_url": "https://github.com/gastownhall/gascity/pull/6007",
+    "8227": {
+      "number": 8227,
+      "title": "fix(mail/beadmail): read-mail retention sweep no longer closes a message marked unread after the snapshot",
+      "html_url": "https://github.com/gastownhall/gascity/pull/8227",
+      "state": "open",
+      "merged": false,
+      "merged_at": null,
+      "mergeable_state": "unstable",
+      "human_review_authors": [
+        "quad341"
+      ],
+      "human_review_comment_authors": [],
+      "human_comment_authors": [],
+      "updated_at": "2026-11-22T12:44:30Z"
+    },
+    "8070": {
+      "number": 8070,
+      "title": "fix(trace): report the specific cap, not no_demand, when a pool with real demand is refused",
+      "html_url": "https://github.com/gastownhall/gascity/pull/8070",
       "state": "open",
       "merged": false,
       "merged_at": null,
       "mergeable_state": "clean",
       "human_review_authors": [],
+      "human_review_comment_authors": [],
+      "human_comment_authors": [],
+      "updated_at": "2026-11-29T15:19:40Z"
+    },
+    "8061": {
+      "number": 8061,
+      "title": "fix: supervisor launchd throttling (#8015) and reaper's false escalation on bd 1.3.1 single-delete (#8007)",
+      "html_url": "https://github.com/gastownhall/gascity/pull/8061",
+      "state": "open",
+      "merged": false,
+      "merged_at": null,
+      "mergeable_state": "clean",
+      "human_review_authors": [],
+      "human_review_comment_authors": [],
+      "human_comment_authors": [],
+      "updated_at": "2026-11-17T04:40:38Z"
+    },
+    "8052": {
+      "number": 8052,
+      "title": "docs(wait): document the every-leg-fatal invariant in prepareWaitWakeStateHooked (#7998)",
+      "html_url": "https://github.com/gastownhall/gascity/pull/8052",
+      "state": "open",
+      "merged": false,
+      "merged_at": null,
+      "mergeable_state": "clean",
+      "human_review_authors": [
+        "kyoto-bonsai"
+      ],
       "human_review_comment_authors": [],
       "human_comment_authors": [
-        "A3Ackerman"
+        "kyoto-bonsai"
       ],
-      "updated_at": "2026-11-29T15:19:52Z"
+      "updated_at": "2026-12-08T03:02:04Z"
     },
-    "6325": {
-      "number": 6325,
-      "title": "fix(worktree): stop TestManagedDryRunDoesNotPublishProvenance flaking on transient git lock files",
-      "html_url": "https://github.com/gastownhall/gascity/pull/6325",
+    "7524": {
+      "number": 7524,
+      "title": "fix(pool): preserve canonical human handoffs",
+      "html_url": "https://github.com/gastownhall/gascity/pull/7524",
       "state": "open",
       "merged": false,
       "merged_at": null,
@@ -59,33 +358,7 @@
       "human_review_authors": [],
       "human_review_comment_authors": [],
       "human_comment_authors": [],
-      "updated_at": "2026-11-22T13:01:46Z"
-    },
-    "6326": {
-      "number": 6326,
-      "title": "fix(tmux): corroborate ListRunning's ServerAbsent with a socket observation",
-      "html_url": "https://github.com/gastownhall/gascity/pull/6326",
-      "state": "open",
-      "merged": false,
-      "merged_at": null,
-      "mergeable_state": "clean",
-      "human_review_authors": [],
-      "human_review_comment_authors": [],
-      "human_comment_authors": [],
-      "updated_at": "2026-11-22T13:01:59Z"
-    },
-    "6337": {
-      "number": 6337,
-      "title": "fix(hook): close 3 fail-open gaps in hookClaimDirLooksLikeRepo repo-marker detection",
-      "html_url": "https://github.com/gastownhall/gascity/pull/6337",
-      "state": "open",
-      "merged": false,
-      "merged_at": null,
-      "mergeable_state": "clean",
-      "human_review_authors": [],
-      "human_review_comment_authors": [],
-      "human_comment_authors": [],
-      "updated_at": "2026-11-22T13:02:26Z"
+      "updated_at": "2026-11-29T16:34:19Z"
     },
     "6410": {
       "number": 6410,
@@ -107,10 +380,10 @@
       ],
       "updated_at": "2026-12-10T16:10:37Z"
     },
-    "7524": {
-      "number": 7524,
-      "title": "fix(pool): preserve canonical human handoffs",
-      "html_url": "https://github.com/gastownhall/gascity/pull/7524",
+    "6337": {
+      "number": 6337,
+      "title": "fix(hook): close 3 fail-open gaps in hookClaimDirLooksLikeRepo repo-marker detection",
+      "html_url": "https://github.com/gastownhall/gascity/pull/6337",
       "state": "open",
       "merged": false,
       "merged_at": null,
@@ -118,352 +391,79 @@
       "human_review_authors": [],
       "human_review_comment_authors": [],
       "human_comment_authors": [],
-      "updated_at": "2026-11-29T16:34:19Z"
+      "updated_at": "2026-11-22T13:02:26Z"
     },
-    "8052": {
-      "number": 8052,
-      "title": "docs(wait): document the every-leg-fatal invariant in prepareWaitWakeStateHooked (#7998)",
-      "html_url": "https://github.com/gastownhall/gascity/pull/8052",
+    "6326": {
+      "number": 6326,
+      "title": "fix(tmux): corroborate ListRunning's ServerAbsent with a socket observation",
+      "html_url": "https://github.com/gastownhall/gascity/pull/6326",
       "state": "open",
       "merged": false,
       "merged_at": null,
       "mergeable_state": "clean",
-      "human_review_authors": [
-        "kyoto-bonsai"
-      ],
+      "human_review_authors": [],
+      "human_review_comment_authors": [],
+      "human_comment_authors": [],
+      "updated_at": "2026-11-22T13:01:59Z"
+    },
+    "6325": {
+      "number": 6325,
+      "title": "fix(worktree): stop TestManagedDryRunDoesNotPublishProvenance flaking on transient git lock files",
+      "html_url": "https://github.com/gastownhall/gascity/pull/6325",
+      "state": "open",
+      "merged": false,
+      "merged_at": null,
+      "mergeable_state": "clean",
+      "human_review_authors": [],
+      "human_review_comment_authors": [],
+      "human_comment_authors": [],
+      "updated_at": "2026-11-22T13:01:46Z"
+    },
+    "6007": {
+      "number": 6007,
+      "title": "fix(beads): consult native-open deferral before dialing the identity probe (#5965)",
+      "html_url": "https://github.com/gastownhall/gascity/pull/6007",
+      "state": "open",
+      "merged": false,
+      "merged_at": null,
+      "mergeable_state": "clean",
+      "human_review_authors": [],
       "human_review_comment_authors": [],
       "human_comment_authors": [
-        "kyoto-bonsai"
+        "A3Ackerman"
       ],
-      "updated_at": "2026-12-08T03:02:04Z"
+      "updated_at": "2026-11-29T15:19:52Z"
     },
-    "8061": {
-      "number": 8061,
-      "title": "fix: supervisor launchd throttling (#8015) and reaper's false escalation on bd 1.3.1 single-delete (#8007)",
-      "html_url": "https://github.com/gastownhall/gascity/pull/8061",
+    "5854": {
+      "number": 5854,
+      "title": "chore(api): regenerate generated artifacts for a new GET /sessions ?enrich= query param",
+      "html_url": "https://github.com/gastownhall/gascity/pull/5854",
       "state": "open",
       "merged": false,
       "merged_at": null,
-      "mergeable_state": "clean",
-      "human_review_authors": [],
-      "human_review_comment_authors": [],
-      "human_comment_authors": [],
-      "updated_at": "2026-11-17T04:40:38Z"
-    },
-    "8070": {
-      "number": 8070,
-      "title": "fix(trace): report the specific cap, not no_demand, when a pool with real demand is refused",
-      "html_url": "https://github.com/gastownhall/gascity/pull/8070",
-      "state": "open",
-      "merged": false,
-      "merged_at": null,
-      "mergeable_state": "clean",
-      "human_review_authors": [],
-      "human_review_comment_authors": [],
-      "human_comment_authors": [],
-      "updated_at": "2026-11-29T15:19:40Z"
-    },
-    "8227": {
-      "number": 8227,
-      "title": "fix(mail/beadmail): read-mail retention sweep no longer closes a message marked unread after the snapshot",
-      "html_url": "https://github.com/gastownhall/gascity/pull/8227",
-      "state": "open",
-      "merged": false,
-      "merged_at": null,
-      "mergeable_state": "unstable",
-      "human_review_authors": [
-        "quad341"
-      ],
-      "human_review_comment_authors": [],
-      "human_comment_authors": [],
-      "updated_at": "2026-11-22T12:44:30Z"
-    },
-    "8789": {
-      "number": 8789,
-      "title": "fix(gc): namedWorkReady must skip blocked in_progress work beads",
-      "html_url": "https://github.com/gastownhall/gascity/pull/8789",
-      "state": "open",
-      "merged": false,
-      "merged_at": null,
-      "mergeable_state": "clean",
+      "mergeable_state": "dirty",
       "human_review_authors": [],
       "human_review_comment_authors": [],
       "human_comment_authors": [
         "quad341"
       ],
-      "updated_at": "2026-12-04T03:43:20Z"
+      "updated_at": "2026-11-17T04:45:03Z"
     },
-    "8878": {
-      "number": 8878,
-      "title": "fix(gc bd): let heartbeat accept bd's own flags, help, and the hb alias",
-      "html_url": "https://github.com/gastownhall/gascity/pull/8878",
-      "state": "open",
-      "merged": false,
-      "merged_at": null,
-      "mergeable_state": "clean",
-      "human_review_authors": [],
-      "human_review_comment_authors": [],
-      "human_comment_authors": [
-        "kyoto-bonsai"
-      ],
-      "updated_at": "2026-11-10T02:49:37Z"
-    },
-    "8982": {
-      "number": 8982,
-      "title": "fix(api): report no provider for any start_command agent, not just the control dispatcher",
-      "html_url": "https://github.com/gastownhall/gascity/pull/8982",
-      "state": "open",
-      "merged": false,
-      "merged_at": null,
-      "mergeable_state": "clean",
-      "human_review_authors": [],
-      "human_review_comment_authors": [],
-      "human_comment_authors": [
-        "kyoto-bonsai"
-      ],
-      "updated_at": "2026-12-06T14:37:53Z"
-    },
-    "9135": {
-      "number": 9135,
-      "title": "fix(opencode): replace preset model ids OpenCode Zen no longer serves",
-      "html_url": "https://github.com/gastownhall/gascity/pull/9135",
-      "state": "open",
-      "merged": false,
-      "merged_at": null,
-      "mergeable_state": "clean",
-      "human_review_authors": [],
-      "human_review_comment_authors": [],
-      "human_comment_authors": [],
-      "updated_at": "2026-11-18T21:40:00Z"
-    },
-    "9152": {
-      "number": 9152,
-      "title": "fix(api): report an invalid extmsg transcript conversation as 400, not 500",
-      "html_url": "https://github.com/gastownhall/gascity/pull/9152",
-      "state": "open",
-      "merged": false,
-      "merged_at": null,
-      "mergeable_state": "clean",
-      "human_review_authors": [],
-      "human_review_comment_authors": [],
-      "human_comment_authors": [],
-      "updated_at": "2026-11-18T21:40:03Z"
-    },
-    "9160": {
-      "number": 9160,
-      "title": "fix(api): list a bounded pool's own named session beside its slots",
-      "html_url": "https://github.com/gastownhall/gascity/pull/9160",
-      "state": "open",
-      "merged": false,
-      "merged_at": null,
-      "mergeable_state": "clean",
-      "human_review_authors": [],
-      "human_review_comment_authors": [],
-      "human_comment_authors": [],
-      "updated_at": "2026-11-20T21:45:34Z"
-    },
-    "9201": {
-      "number": 9201,
-      "title": "fix(hook): give each claim step its own budget so the stop gate cannot starve the CAS",
-      "html_url": "https://github.com/gastownhall/gascity/pull/9201",
-      "state": "open",
-      "merged": false,
-      "merged_at": null,
-      "mergeable_state": "clean",
-      "human_review_authors": [],
-      "human_review_comment_authors": [],
-      "human_comment_authors": [
-        "julianknutsen"
-      ],
-      "updated_at": "2026-12-11T08:19:25Z"
-    },
-    "9202": {
-      "number": 9202,
-      "title": "fix(dispatch): take over an exclusive reservation held by a closed drain",
-      "html_url": "https://github.com/gastownhall/gascity/pull/9202",
-      "state": "open",
-      "merged": false,
-      "merged_at": null,
-      "mergeable_state": "clean",
-      "human_review_authors": [],
-      "human_review_comment_authors": [],
-      "human_comment_authors": [],
-      "updated_at": "2026-11-18T14:38:19Z"
-    },
-    "9205": {
-      "number": 9205,
-      "title": "fix(bd env): strip inherited BEADS_DOLT_SERVER_DATABASE and _MODE from child envs",
-      "html_url": "https://github.com/gastownhall/gascity/pull/9205",
-      "state": "open",
-      "merged": false,
-      "merged_at": null,
-      "mergeable_state": "clean",
-      "human_review_authors": [],
-      "human_review_comment_authors": [],
-      "human_comment_authors": [],
-      "updated_at": "2026-11-18T12:13:10Z"
-    },
-    "9220": {
-      "number": 9220,
-      "title": "feat(dashboard): surface open human gates in \"Needs you\" via a dedicated queue",
-      "html_url": "https://github.com/gastownhall/gascity/pull/9220",
+    "5365": {
+      "number": 5365,
+      "title": "fix(supervisor): auto-unregister on repeated stale-config load failures (#5313)",
+      "html_url": "https://github.com/gastownhall/gascity/pull/5365",
       "state": "open",
       "merged": false,
       "merged_at": null,
       "mergeable_state": "dirty",
       "human_review_authors": [],
       "human_review_comment_authors": [],
-      "human_comment_authors": [],
-      "updated_at": "2026-11-18T11:09:44Z"
-    },
-    "9244": {
-      "number": 9244,
-      "title": "fix(dashboard): Workers active counts every running non-orchestration session (#9230)",
-      "html_url": "https://github.com/gastownhall/gascity/pull/9244",
-      "state": "open",
-      "merged": false,
-      "merged_at": null,
-      "mergeable_state": "dirty",
-      "human_review_authors": [],
-      "human_review_comment_authors": [],
-      "human_comment_authors": [],
-      "updated_at": "2026-11-18T11:01:32Z"
-    },
-    "9318": {
-      "number": 9318,
-      "title": "fix(events): verified principal sets the supervisor API event actor (#9180 option A)",
-      "html_url": "https://github.com/gastownhall/gascity/pull/9318",
-      "state": "open",
-      "merged": false,
-      "merged_at": null,
-      "mergeable_state": "clean",
-      "human_review_authors": [],
-      "human_review_comment_authors": [],
-      "human_comment_authors": [],
-      "updated_at": "2026-11-20T04:26:09Z"
-    },
-    "9319": {
-      "number": 9319,
-      "title": "fix(dashboard): Workers active counts every running non-orchestration session (#9230)",
-      "html_url": "https://github.com/gastownhall/gascity/pull/9319",
-      "state": "open",
-      "merged": false,
-      "merged_at": null,
-      "mergeable_state": "dirty",
-      "human_review_authors": [],
-      "human_review_comment_authors": [],
-      "human_comment_authors": [],
-      "updated_at": "2026-11-20T04:26:06Z"
-    },
-    "9340": {
-      "number": 9340,
-      "title": "fix(events): record the CLI actor as claimed_actor; stored actor is unknown (#9180 option 3)",
-      "html_url": "https://github.com/gastownhall/gascity/pull/9340",
-      "state": "open",
-      "merged": false,
-      "merged_at": null,
-      "mergeable_state": "clean",
-      "human_review_authors": [],
-      "human_review_comment_authors": [],
-      "human_comment_authors": [],
-      "updated_at": "2026-11-20T20:28:27Z"
-    },
-    "9482": {
-      "number": 9482,
-      "title": "cmd/gc: use the endpoint-keyed Dolt password for the direct probe (9402)",
-      "html_url": "https://github.com/gastownhall/gascity/pull/9482",
-      "state": "open",
-      "merged": false,
-      "merged_at": null,
-      "mergeable_state": "clean",
-      "human_review_authors": [],
-      "human_review_comment_authors": [],
-      "human_comment_authors": [],
-      "updated_at": "2026-11-29T15:19:36Z"
-    },
-    "9516": {
-      "number": 9516,
-      "title": "fix(config): let a session see a wisp it already claimed (#9442)",
-      "html_url": "https://github.com/gastownhall/gascity/pull/9516",
-      "state": "open",
-      "merged": false,
-      "merged_at": null,
-      "mergeable_state": "clean",
-      "human_review_authors": [],
-      "human_review_comment_authors": [],
-      "human_comment_authors": [],
-      "updated_at": "2026-12-02T12:15:24Z"
-    },
-    "9517": {
-      "number": 9517,
-      "title": "fix(dispatch): settle a scope body as fail when a member closes after a sibling failed (#9507)",
-      "html_url": "https://github.com/gastownhall/gascity/pull/9517",
-      "state": "open",
-      "merged": false,
-      "merged_at": null,
-      "mergeable_state": "clean",
-      "human_review_authors": [],
-      "human_review_comment_authors": [],
       "human_comment_authors": [
-        "julianknutsen"
+        "kyoto-bonsai",
+        "quad341"
       ],
-      "updated_at": "2026-11-27T13:40:26Z"
-    },
-    "9546": {
-      "number": 9546,
-      "title": "fix(supervisor): refuse shell-only provider routing names on install",
-      "html_url": "https://github.com/gastownhall/gascity/pull/9546",
-      "state": "open",
-      "merged": false,
-      "merged_at": null,
-      "mergeable_state": "clean",
-      "human_review_authors": [
-        "kyoto-bonsai"
-      ],
-      "human_review_comment_authors": [],
-      "human_comment_authors": [
-        "kyoto-bonsai"
-      ],
-      "updated_at": "2026-12-08T12:08:19Z"
-    },
-    "9555": {
-      "number": 9555,
-      "title": "test(cmd/gc): give the default-branch probe tests a deadline a cold git start can meet",
-      "html_url": "https://github.com/gastownhall/gascity/pull/9555",
-      "state": "open",
-      "merged": false,
-      "merged_at": null,
-      "mergeable_state": "clean",
-      "human_review_authors": [],
-      "human_review_comment_authors": [],
-      "human_comment_authors": [],
-      "updated_at": "2026-11-28T03:25:16Z"
-    },
-    "9560": {
-      "number": 9560,
-      "title": "fix(dolt): mol-dog-backup exits non-zero when a database fails to sync",
-      "html_url": "https://github.com/gastownhall/gascity/pull/9560",
-      "state": "open",
-      "merged": false,
-      "merged_at": null,
-      "mergeable_state": "clean",
-      "human_review_authors": [],
-      "human_review_comment_authors": [],
-      "human_comment_authors": [],
-      "updated_at": "2026-11-29T15:13:37Z"
-    },
-    "9877": {
-      "number": 9877,
-      "title": "fix(orders): pass the event provider to the dispatch gate's event cursor",
-      "html_url": "https://github.com/gastownhall/gascity/pull/9877",
-      "state": "open",
-      "merged": false,
-      "merged_at": null,
-      "mergeable_state": "clean",
-      "human_review_authors": [],
-      "human_review_comment_authors": [],
-      "human_comment_authors": [],
-      "updated_at": "2026-12-11T03:31:05Z"
+      "updated_at": "2026-11-29T17:22:23Z"
     }
   }
 }

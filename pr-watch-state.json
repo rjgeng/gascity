@@ -1,6 +1,6 @@
 {
   "author": "rjgeng",
-  "generated_at": "2026-12-11T17:49:56Z",
+  "generated_at": "2026-12-11T18:46:00Z",
   "prs": {
     "5365": {
       "number": 5365,
@@ -274,7 +274,7 @@
       "merged": false,
       "merged_at": null,
       "mergeable_state": "clean",
-      "updated_at": "2026-12-11T10:31:27Z",
+      "updated_at": "2026-12-11T18:42:57Z",
       "human_review_authors": [],
       "human_review_comment_authors": [],
       "human_comment_authors": [

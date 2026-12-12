@@ -273,7 +273,7 @@
       "merged": false,
       "merged_at": null,
       "mergeable_state": "clean",
-      "updated_at": "2026-12-12T12:37:20Z",
+      "updated_at": "2026-12-12T13:41:03Z",
       "human_review_authors": [],
       "human_review_comment_authors": [],
       "human_comment_authors": [
@@ -476,7 +476,20 @@
       "human_review_authors": [],
       "human_review_comment_authors": [],
       "human_comment_authors": []
+    },
+    "10003": {
+      "number": 10003,
+      "title": "fix(shutdown): drop a refusing bead store in the controller's shutdown",
+      "html_url": "https://github.com/gastownhall/gascity/pull/10003",
+      "state": "open",
+      "merged": false,
+      "merged_at": null,
+      "mergeable_state": "blocked",
+      "updated_at": "2026-12-12T13:46:10Z",
+      "human_review_authors": [],
+      "human_review_comment_authors": [],
+      "human_comment_authors": []
     }
   },
-  "generated_at": "2026-12-12T12:48:24Z"
+  "generated_at": "2026-12-12T13:48:31Z"
 }

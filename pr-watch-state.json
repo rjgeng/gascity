@@ -273,7 +273,7 @@
       "merged": false,
       "merged_at": null,
       "mergeable_state": "clean",
-      "updated_at": "2026-12-12T16:39:16Z",
+      "updated_at": "2026-12-12T17:42:45Z",
       "human_review_authors": [],
       "human_review_comment_authors": [],
       "human_comment_authors": [
@@ -484,12 +484,12 @@
       "state": "open",
       "merged": false,
       "merged_at": null,
-      "mergeable_state": "blocked",
+      "mergeable_state": "unstable",
       "updated_at": "2026-12-12T16:47:17Z",
       "human_review_authors": [],
       "human_review_comment_authors": [],
       "human_comment_authors": []
     }
   },
-  "generated_at": "2026-12-12T16:48:16Z"
+  "generated_at": "2026-12-12T17:44:00Z"
 }

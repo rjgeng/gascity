@@ -1,6 +1,6 @@
 {
   "author": "rjgeng",
-  "generated_at": "2026-12-13T12:44:00.000000+00:00",
+  "generated_at": "2026-12-13T13:44:00.000000+00:00",
   "prs": {
     "10003": {
       "html_url": "https://github.com/gastownhall/gascity/pull/10003",
@@ -30,7 +30,8 @@
     "5854": {
       "html_url": "https://github.com/gastownhall/gascity/pull/5854",
       "human_comment_authors": [
-        "quad341"
+        "quad341",
+        "rjgeng"
       ],
       "mergeable_state": "unstable",
       "merged": false,
@@ -43,7 +44,8 @@
     "6007": {
       "html_url": "https://github.com/gastownhall/gascity/pull/6007",
       "human_comment_authors": [
-        "A3Ackerman"
+        "A3Ackerman",
+        "rjgeng"
       ],
       "mergeable_state": "clean",
       "merged": false,
@@ -91,7 +93,8 @@
       "human_comment_authors": [
         "brandonmartin",
         "kyoto-bonsai",
-        "quad341"
+        "quad341",
+        "rjgeng"
       ],
       "mergeable_state": "blocked",
       "merged": false,
@@ -139,7 +142,7 @@
       "human_comment_authors": [
         "quad341"
       ],
-      "mergeable_state": "blocked",
+      "mergeable_state": "unstable",
       "merged": false,
       "merged_at": null,
       "number": 8227,
@@ -150,7 +153,8 @@
     "8789": {
       "html_url": "https://github.com/gastownhall/gascity/pull/8789",
       "human_comment_authors": [
-        "quad341"
+        "quad341",
+        "rjgeng"
       ],
       "mergeable_state": "clean",
       "merged": false,
@@ -222,7 +226,8 @@
     "9201": {
       "html_url": "https://github.com/gastownhall/gascity/pull/9201",
       "human_comment_authors": [
-        "julianknutsen"
+        "julianknutsen",
+        "rjgeng"
       ],
       "mergeable_state": "clean",
       "merged": false,
@@ -230,7 +235,7 @@
       "number": 9201,
       "state": "open",
       "title": "fix(hook): give each claim step its own budget so the stop gate cannot starve the CAS",
-      "updated_at": "2026-12-13T12:46:48Z"
+      "updated_at": "2026-12-13T13:39:31Z"
     },
     "9202": {
       "html_url": "https://github.com/gastownhall/gascity/pull/9202",
@@ -311,7 +316,9 @@
     },
     "9482": {
       "html_url": "https://github.com/gastownhall/gascity/pull/9482",
-      "human_comment_authors": [],
+      "human_comment_authors": [
+        "rjgeng"
+      ],
       "mergeable_state": "clean",
       "merged": false,
       "merged_at": null,
@@ -347,7 +354,8 @@
     "9546": {
       "html_url": "https://github.com/gastownhall/gascity/pull/9546",
       "human_comment_authors": [
-        "kyoto-bonsai"
+        "kyoto-bonsai",
+        "rjgeng"
       ],
       "mergeable_state": "clean",
       "merged": false,
@@ -359,7 +367,9 @@
     },
     "9555": {
       "html_url": "https://github.com/gastownhall/gascity/pull/9555",
-      "human_comment_authors": [],
+      "human_comment_authors": [
+        "rjgeng"
+      ],
       "mergeable_state": "clean",
       "merged": false,
       "merged_at": null,
@@ -370,7 +380,9 @@
     },
     "9560": {
       "html_url": "https://github.com/gastownhall/gascity/pull/9560",
-      "human_comment_authors": [],
+      "human_comment_authors": [
+        "rjgeng"
+      ],
       "mergeable_state": "clean",
       "merged": false,
       "merged_at": null,

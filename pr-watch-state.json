@@ -1,17 +1,17 @@
 {
   "author": "rjgeng",
-  "generated_at": "2026-12-14T04:46:55.730605+00:00",
+  "generated_at": "2026-12-14T05:49:18.652501+00:00",
   "prs": {
     "10003": {
       "html_url": "https://github.com/gastownhall/gascity/pull/10003",
       "human_comment_authors": [],
-      "mergeable_state": "unstable",
+      "mergeable_state": "clean",
       "merged": false,
       "merged_at": null,
       "number": 10003,
       "state": "open",
       "title": "fix(shutdown): drop a refusing bead store in the controller's shutdown",
-      "updated_at": "2026-12-13T03:17:20Z"
+      "updated_at": "2026-12-14T05:21:51Z"
     },
     "5365": {
       "html_url": "https://github.com/gastownhall/gascity/pull/5365",
@@ -215,7 +215,7 @@
       "number": 9201,
       "state": "open",
       "title": "fix(hook): give each claim step its own budget so the stop gate cannot starve the CAS",
-      "updated_at": "2026-12-14T04:38:31Z"
+      "updated_at": "2026-12-14T05:41:59Z"
     },
     "9202": {
       "html_url": "https://github.com/gastownhall/gascity/pull/9202",

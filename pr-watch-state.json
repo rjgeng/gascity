@@ -1,6 +1,6 @@
 {
   "author": "rjgeng",
-  "generated_at": "2026-12-14T21:46:23.480294+00:00",
+  "generated_at": "2026-12-14T22:49:33.070375+00:00",
   "prs": {
     "5365": {
       "number": 5365,
@@ -12,7 +12,8 @@
       "merged_at": null,
       "updated_at": "2026-12-12T11:44:24Z",
       "human_comment_authors": [
-        "kyoto-bonsai"
+        "kyoto-bonsai",
+        "quad341"
       ]
     },
     "5854": {
@@ -24,7 +25,9 @@
       "merged": false,
       "merged_at": null,
       "updated_at": "2026-12-12T11:39:12Z",
-      "human_comment_authors": []
+      "human_comment_authors": [
+        "quad341"
+      ]
     },
     "6007": {
       "number": 6007,
@@ -114,7 +117,9 @@
       "merged": false,
       "merged_at": null,
       "updated_at": "2026-12-13T12:42:18Z",
-      "human_comment_authors": []
+      "human_comment_authors": [
+        "quad341"
+      ]
     },
     "8789": {
       "number": 8789,
@@ -125,7 +130,9 @@
       "merged": false,
       "merged_at": null,
       "updated_at": "2026-12-04T03:43:20Z",
-      "human_comment_authors": []
+      "human_comment_authors": [
+        "quad341"
+      ]
     },
     "8878": {
       "number": 8878,
@@ -194,8 +201,10 @@
       "mergeable_state": "clean",
       "merged": false,
       "merged_at": null,
-      "updated_at": "2026-12-14T21:44:47Z",
-      "human_comment_authors": []
+      "updated_at": "2026-12-14T22:37:59Z",
+      "human_comment_authors": [
+        "julianknutsen"
+      ]
     },
     "9202": {
       "number": 9202,
@@ -305,7 +314,9 @@
       "merged": false,
       "merged_at": null,
       "updated_at": "2026-11-27T13:40:26Z",
-      "human_comment_authors": []
+      "human_comment_authors": [
+        "julianknutsen"
+      ]
     },
     "9546": {
       "number": 9546,

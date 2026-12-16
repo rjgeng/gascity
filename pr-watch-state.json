@@ -1,6 +1,6 @@
 {
   "author": "rjgeng",
-  "generated_at": "2026-12-16T20:47:55.908100+00:00",
+  "generated_at": "2026-12-16T21:47:47.141590+00:00",
   "prs": {
     "10003": {
       "html_url": "https://github.com/gastownhall/gascity/pull/10003",
@@ -32,7 +32,7 @@
       "human_comment_authors": [
         "quad341"
       ],
-      "mergeable_state": "unstable",
+      "mergeable_state": "dirty",
       "merged": false,
       "merged_at": null,
       "number": 5854,
@@ -215,7 +215,7 @@
       "number": 9201,
       "state": "open",
       "title": "fix(hook): give each claim step its own budget so the stop gate cannot starve the CAS",
-      "updated_at": "2026-12-16T20:39:20Z"
+      "updated_at": "2026-12-16T21:42:25Z"
     },
     "9202": {
       "html_url": "https://github.com/gastownhall/gascity/pull/9202",
@@ -242,7 +242,7 @@
     "9220": {
       "html_url": "https://github.com/gastownhall/gascity/pull/9220",
       "human_comment_authors": [],
-      "mergeable_state": "unstable",
+      "mergeable_state": "dirty",
       "merged": false,
       "merged_at": null,
       "number": 9220,
@@ -253,7 +253,7 @@
     "9244": {
       "html_url": "https://github.com/gastownhall/gascity/pull/9244",
       "human_comment_authors": [],
-      "mergeable_state": "unstable",
+      "mergeable_state": "dirty",
       "merged": false,
       "merged_at": null,
       "number": 9244,
@@ -264,7 +264,7 @@
     "9318": {
       "html_url": "https://github.com/gastownhall/gascity/pull/9318",
       "human_comment_authors": [],
-      "mergeable_state": "clean",
+      "mergeable_state": "dirty",
       "merged": false,
       "merged_at": null,
       "number": 9318,
@@ -275,7 +275,7 @@
     "9319": {
       "html_url": "https://github.com/gastownhall/gascity/pull/9319",
       "human_comment_authors": [],
-      "mergeable_state": "unstable",
+      "mergeable_state": "dirty",
       "merged": false,
       "merged_at": null,
       "number": 9319,

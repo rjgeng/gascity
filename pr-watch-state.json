@@ -1,18 +1,7 @@
 {
   "author": "rjgeng",
-  "generated_at": "2026-12-16T10:47:45.231875+00:00",
+  "generated_at": "2026-12-16T11:47:50.065536+00:00",
   "prs": {
-    "10003": {
-      "html_url": "https://github.com/gastownhall/gascity/pull/10003",
-      "human_comment_authors": [],
-      "mergeable_state": "clean",
-      "merged": false,
-      "merged_at": null,
-      "number": 10003,
-      "state": "open",
-      "title": "fix(shutdown): drop a refusing bead store in the controller's shutdown",
-      "updated_at": "2026-12-14T05:21:51Z"
-    },
     "5365": {
       "html_url": "https://github.com/gastownhall/gascity/pull/5365",
       "human_comment_authors": [
@@ -215,7 +204,7 @@
       "number": 9201,
       "state": "open",
       "title": "fix(hook): give each claim step its own budget so the stop gate cannot starve the CAS",
-      "updated_at": "2026-12-16T10:37:24Z"
+      "updated_at": "2026-12-16T11:41:13Z"
     },
     "9202": {
       "html_url": "https://github.com/gastownhall/gascity/pull/9202",
@@ -374,6 +363,17 @@
       "state": "open",
       "title": "fix(orders): pass the event provider to the dispatch gate's event cursor",
       "updated_at": "2026-12-11T03:31:05Z"
+    },
+    "10003": {
+      "html_url": "https://github.com/gastownhall/gascity/pull/10003",
+      "human_comment_authors": [],
+      "mergeable_state": "clean",
+      "merged": false,
+      "merged_at": null,
+      "number": 10003,
+      "state": "open",
+      "title": "fix(shutdown): drop a refusing bead store in the controller's shutdown",
+      "updated_at": "2026-12-14T05:21:51Z"
     }
   }
 }

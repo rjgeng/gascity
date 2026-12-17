@@ -1,6 +1,6 @@
 {
   "author": "rjgeng",
-  "generated_at": "2026-12-17T18:48:06.000Z",
+  "generated_at": "2026-12-17T19:48:34.000Z",
   "prs": {
     "5365": {
       "number": 5365,
@@ -201,7 +201,7 @@
       "mergeable_state": "clean",
       "html_url": "https://github.com/gastownhall/gascity/pull/9201",
       "title": "fix(hook): give each claim step its own budget so the stop gate cannot starve the CAS",
-      "updated_at": "2026-12-17T18:38:10Z",
+      "updated_at": "2026-12-17T19:42:08Z",
       "human_comment_authors": [
         "julianknutsen"
       ]

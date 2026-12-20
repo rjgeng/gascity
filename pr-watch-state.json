@@ -1,7 +1,19 @@
 {
   "author": "rjgeng",
-  "generated_at": "2026-12-20T22:49:11Z",
+  "generated_at": "2026-12-20T23:48:36Z",
   "prs": {
+    "10003": {
+      "html_url": "https://github.com/gastownhall/gascity/pull/10003",
+      "human_comment_authors": [],
+      "human_review_authors": [],
+      "mergeable_state": "clean",
+      "merged": false,
+      "merged_at": null,
+      "number": 10003,
+      "state": "open",
+      "title": "fix(shutdown): drop a refusing bead store in the controller's shutdown",
+      "updated_at": "2026-12-14T05:21:51Z"
+    },
     "5365": {
       "html_url": "https://github.com/gastownhall/gascity/pull/5365",
       "human_comment_authors": [
@@ -99,7 +111,7 @@
       "human_review_authors": [
         "kyoto-bonsai"
       ],
-      "mergeable_state": "clean",
+      "mergeable_state": "unknown",
       "merged": false,
       "merged_at": null,
       "number": 8061,
@@ -398,18 +410,6 @@
       "state": "open",
       "title": "fix(orders): pass the event provider to the dispatch gate's event cursor",
       "updated_at": "2026-12-11T03:31:05Z"
-    },
-    "10003": {
-      "html_url": "https://github.com/gastownhall/gascity/pull/10003",
-      "human_comment_authors": [],
-      "human_review_authors": [],
-      "mergeable_state": "clean",
-      "merged": false,
-      "merged_at": null,
-      "number": 10003,
-      "state": "open",
-      "title": "fix(shutdown): drop a refusing bead store in the controller's shutdown",
-      "updated_at": "2026-12-14T05:21:51Z"
     }
   }
 }

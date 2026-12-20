@@ -1,6 +1,6 @@
 {
   "author": "rjgeng",
-  "generated_at": "2026-12-20T01:52:24Z",
+  "generated_at": "2026-12-20T02:49:32Z",
   "prs": {
     "5365": {
       "number": 5365,
@@ -133,6 +133,20 @@
       ],
       "human_comment_authors": []
     },
+    "8789": {
+      "number": 8789,
+      "title": "fix(gc): namedWorkReady must skip blocked in_progress work beads",
+      "state": "open",
+      "merged": false,
+      "merged_at": null,
+      "mergeable_state": "clean",
+      "html_url": "https://github.com/gastownhall/gascity/pull/8789",
+      "updated_at": "2026-12-04T03:43:20Z",
+      "human_review_authors": [],
+      "human_comment_authors": [
+        "quad341"
+      ]
+    },
     "8878": {
       "number": 8878,
       "title": "fix(gc bd): let heartbeat accept bd's own flags, help, and the hb alias",
@@ -159,20 +173,6 @@
       "human_review_authors": [],
       "human_comment_authors": [
         "kyoto-bonsai"
-      ]
-    },
-    "8789": {
-      "number": 8789,
-      "title": "fix(gc): namedWorkReady must skip blocked in_progress work beads",
-      "state": "open",
-      "merged": false,
-      "merged_at": null,
-      "mergeable_state": "clean",
-      "html_url": "https://github.com/gastownhall/gascity/pull/8789",
-      "updated_at": "2026-12-04T03:43:20Z",
-      "human_review_authors": [],
-      "human_comment_authors": [
-        "quad341"
       ]
     },
     "9135": {

@@ -1,6 +1,6 @@
 {
   "author": "rjgeng",
-  "generated_at": "2026-12-22T05:49:04Z",
+  "generated_at": "2026-12-22T06:48:21Z",
   "prs": {
     "10003": {
       "html_url": "https://github.com/gastownhall/gascity/pull/10003",
@@ -301,7 +301,7 @@
       "human_review_authors": [
         "rjgeng"
       ],
-      "mergeable_state": "clean",
+      "mergeable_state": "dirty",
       "merged": false,
       "number": 9244,
       "state": "open",
@@ -327,7 +327,7 @@
       "human_review_authors": [
         "rjgeng"
       ],
-      "mergeable_state": "clean",
+      "mergeable_state": "dirty",
       "merged": false,
       "number": 9319,
       "state": "open",

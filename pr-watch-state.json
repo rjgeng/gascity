@@ -1,6 +1,6 @@
 {
   "author": "rjgeng",
-  "generated_at": "2026-12-28T21:48:15Z",
+  "generated_at": "2026-12-28T22:48:16Z",
   "prs": {
     "5365": {
       "number": 5365,
@@ -258,9 +258,9 @@
       "title": "feat(dashboard): surface open human gates in \"Needs you\" via a dedicated queue",
       "state": "open",
       "merged": false,
-      "mergeable_state": "blocked",
+      "mergeable_state": "clean",
       "html_url": "https://github.com/gastownhall/gascity/pull/9220",
-      "updated_at": "2026-12-28T13:55:13Z",
+      "updated_at": "2026-12-28T22:00:42Z",
       "human_comment_authors": [],
       "human_review_authors": [],
       "human_review_comment_authors": []

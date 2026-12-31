@@ -1,6 +1,6 @@
 {
   "author": "rjgeng",
-  "generated_at": "2026-12-31T06:48:00Z",
+  "generated_at": "2026-12-31T07:49:06Z",
   "prs": {
     "10003": {
       "number": 10003,
@@ -304,18 +304,6 @@
       "human_review_comment_authors": [],
       "updated_at": "2026-12-13T12:42:18Z"
     },
-    "7524": {
-      "number": 7524,
-      "title": "fix(pool): preserve canonical human handoffs",
-      "html_url": "https://github.com/gastownhall/gascity/pull/7524",
-      "state": "open",
-      "merged": false,
-      "mergeable_state": "clean",
-      "human_comment_authors": [],
-      "human_review_authors": [],
-      "human_review_comment_authors": [],
-      "updated_at": "2026-11-29T16:34:19Z"
-    },
     "8070": {
       "number": 8070,
       "title": "fix(trace): report the specific cap, not no_demand, when a pool with real demand is refused",
@@ -344,6 +332,18 @@
       ],
       "human_review_comment_authors": [],
       "updated_at": "2026-12-28T13:49:49Z"
+    },
+    "7524": {
+      "number": 7524,
+      "title": "fix(pool): preserve canonical human handoffs",
+      "html_url": "https://github.com/gastownhall/gascity/pull/7524",
+      "state": "open",
+      "merged": false,
+      "mergeable_state": "clean",
+      "human_comment_authors": [],
+      "human_review_authors": [],
+      "human_review_comment_authors": [],
+      "updated_at": "2026-11-29T16:34:19Z"
     },
     "6337": {
       "number": 6337,

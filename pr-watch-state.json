@@ -1,6 +1,6 @@
 {
   "author": "rjgeng",
-  "generated_at": "2026-12-31T16:47:03Z",
+  "generated_at": "2026-12-31T17:52:51Z",
   "prs": {
     "10003": {
       "html_url": "https://github.com/gastownhall/gascity/pull/10003",
@@ -201,12 +201,12 @@
       "human_comment_authors": [],
       "human_review_authors": [],
       "human_review_comment_authors": [],
-      "mergeable_state": "dirty",
+      "mergeable_state": "clean",
       "merged": false,
       "number": 9135,
       "state": "open",
       "title": "fix(opencode): replace preset model ids OpenCode Zen no longer serves",
-      "updated_at": "2026-11-18T21:40:00Z"
+      "updated_at": "2026-12-31T17:16:31Z"
     },
     "9152": {
       "html_url": "https://github.com/gastownhall/gascity/pull/9152",
@@ -288,12 +288,12 @@
       "human_comment_authors": [],
       "human_review_authors": [],
       "human_review_comment_authors": [],
-      "mergeable_state": "blocked",
+      "mergeable_state": "clean",
       "merged": false,
       "number": 9244,
       "state": "open",
       "title": "fix(dashboard): Workers active counts every running non-orchestration session (#9230)",
-      "updated_at": "2026-12-31T16:17:24Z"
+      "updated_at": "2026-12-31T17:34:05Z"
     },
     "9318": {
       "html_url": "https://github.com/gastownhall/gascity/pull/9318",

@@ -65,7 +65,9 @@
       "updated_at": "2026-12-28T12:34:11Z",
       "html_url": "https://github.com/gastownhall/gascity/pull/6326",
       "human_comment_authors": [],
-      "human_review_authors": [],
+      "human_review_authors": [
+        "kyoto-bonsai"
+      ],
       "human_review_comment_authors": []
     },
     "6337": {
@@ -104,7 +106,9 @@
         "kyoto-bonsai",
         "quad341"
       ],
-      "human_review_authors": [],
+      "human_review_authors": [
+        "kyoto-bonsai"
+      ],
       "human_review_comment_authors": []
     },
     "8070": {
@@ -128,7 +132,9 @@
       "updated_at": "2026-12-13T12:42:18Z",
       "html_url": "https://github.com/gastownhall/gascity/pull/8227",
       "human_comment_authors": [],
-      "human_review_authors": [],
+      "human_review_authors": [
+        "quad341"
+      ],
       "human_review_comment_authors": []
     },
     "8789": {
@@ -356,7 +362,9 @@
       "human_comment_authors": [
         "kyoto-bonsai"
       ],
-      "human_review_authors": [],
+      "human_review_authors": [
+        "kyoto-bonsai"
+      ],
       "human_review_comment_authors": []
     },
     "9555": {
@@ -408,5 +416,5 @@
       "human_review_comment_authors": []
     }
   },
-  "generated_at": "2026-12-31T21:50:43Z"
+  "generated_at": "2026-12-31T22:48:59Z"
 }
